@@ -1,6 +1,6 @@
 ## [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
 
-## [Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
+## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * PC
 * NPC
 * Companion
