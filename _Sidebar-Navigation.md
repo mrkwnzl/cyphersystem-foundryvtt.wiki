@@ -7,7 +7,7 @@
 * Community
 * Token
 
-## Dice Macros
+## Macros
 * Quick Roll
 * Eased/Hindered Rolls
 * d6/d10/d20/d100
