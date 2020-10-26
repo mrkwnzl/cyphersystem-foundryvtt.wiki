@@ -1,4 +1,4 @@
-### Actors
+## Actors
 * PC
 * NPC
 * Companion
