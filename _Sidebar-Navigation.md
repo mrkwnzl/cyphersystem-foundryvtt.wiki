@@ -1,7 +1,6 @@
 ### Actors
-
-* PC
-* NPC
-* Companion
-* Community
-* Token
+PC
+NPC
+Companion
+Community
+Token
