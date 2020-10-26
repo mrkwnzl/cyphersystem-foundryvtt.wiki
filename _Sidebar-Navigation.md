@@ -13,3 +13,5 @@
 * d6/d10/d20/d100
 * Recovery Roll
 * Spend Effort
+
+## Tips & Tricks
