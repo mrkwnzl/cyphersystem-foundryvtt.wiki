@@ -1,7 +1,7 @@
 ## [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
-* PC
+* [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet)
 * NPC
 * Companion
 * Community
