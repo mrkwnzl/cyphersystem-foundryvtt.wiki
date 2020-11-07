@@ -1,16 +1,10 @@
 There are 5 Actor Types, all with their own sheets:
 
 1. [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet)
-2. NPC
+2. [NPC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Actor-Sheet)
 3. Companion (Predation)
 4. Community (Numenera Destiny)
-5. Token.
-
-### The NPC Sheet
-
-The NPC sheet is for your NPC needs. It has text fields for Level, Health, Damage, and Armor, for easy reference. You can copy & paste the description of the NPC into the editor.
-
-I recommend adding the level and health bar to the token of NPCs. This greatly speeds up the game, in my experience.
+5. Token
 
 ### The Companion Sheet
 
