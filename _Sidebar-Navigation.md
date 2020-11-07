@@ -5,7 +5,7 @@
 * [NPC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Actor-Sheet)
 * [Companion](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Actor-Sheet)
 * [Community](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Actor-Sheet)
-* Token
+* [Token](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Actor-Sheet)
 
 ## Macros
 * Quick Roll
