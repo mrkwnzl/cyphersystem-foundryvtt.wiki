@@ -1,4 +1,5 @@
 ## [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
+* [General Usage](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage)
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet)
