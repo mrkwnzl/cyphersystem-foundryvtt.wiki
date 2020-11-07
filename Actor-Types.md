@@ -3,12 +3,8 @@ There are 5 Actor Types, all with their own sheets:
 1. [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet)
 2. [NPC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Actor-Sheet)
 3. [Companion (Predation)](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Actor-Sheet)
-4. Community (Numenera Destiny)
+4. [Community (Numenera Destiny)](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Actor-Sheet)
 5. Token
-
-### The Community Sheet
-
-The Community sheet is used for communities from Numenera Destiny. Can be used in other games as well. Should also be self-explanatory. Let me know if you have questions.
 
 ### The Token Sheet
 
