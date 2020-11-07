@@ -3,7 +3,7 @@
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet)
 * [NPC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Actor-Sheet)
-* Companion
+* [Companion](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Actor-Sheet)
 * Community
 * Token
 
