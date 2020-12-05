@@ -9,7 +9,7 @@
 * [Community](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Actor-Sheet)
 * [Token](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Actor-Sheet)
 
-## Macros
+## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Quick Roll]()
 * [Eased/Hindered Rolls]()
 * [d6/d10/d20/d100]()
