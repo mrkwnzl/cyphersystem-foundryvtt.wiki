@@ -21,3 +21,4 @@
 ## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
 * [Recommended Modules]()
 * [Sorting & Categorizing items (Skill, Abilities, Equipment)]()
+* [Templates for Actors & Items]()
