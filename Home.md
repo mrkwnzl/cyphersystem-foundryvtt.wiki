@@ -1,6 +1,6 @@
 Welcome to the wiki of the Cypher System for Foundry VTT! Here you find explanations and usage examples for each of the different actor types, how to set up the macros, and tips and tricks.
 
-For a user manual for Foundry VTT, see the official homepage, the official Foundry VTT Discord Server, or the Foundry VTT wiki.
+For a user manual for Foundry VTT, see the [official homepage](https://foundryvtt.com/kb/), the [official Foundry VTT Discord Server](https://discord.gg/foundryvtt), or the [Foundry VTT wiki](https://foundryvtt.wiki/en/home).
 
 ## Support and staying up-to-date
 
