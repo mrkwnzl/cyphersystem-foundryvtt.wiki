@@ -18,5 +18,6 @@
 * [All-in-One Roll]()
 * [All-in-One Template]()
 
-## Tips & Tricks
+## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
+* [Recommended Modules]()
 * [Sorting & Categorizing items (Skill, Abilities, Equipment)]()
