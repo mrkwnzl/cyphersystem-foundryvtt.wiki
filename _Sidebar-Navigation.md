@@ -10,7 +10,7 @@
 * [Token](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Actor-Sheet)
 
 ## Macros
-* [Quick Roll]
+* [Quick Roll]()
 * [Eased/Hindered Rolls]()
 * [d6/d10/d20/d100]()
 * [Recovery Roll]()
