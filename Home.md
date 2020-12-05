@@ -2,6 +2,10 @@ Welcome to the wiki of the Cypher System for Foundry VTT! Here you find explanat
 
 For a user manual or general support for Foundry VTT, see the [official homepage](https://foundryvtt.com/kb/), the [official Foundry VTT Discord Server](https://discord.gg/foundryvtt), or the [Foundry VTT wiki](https://foundryvtt.wiki/en/home).
 
+## Change log
+
+You can find the change log of the latest release on the [GitHub release page](https://github.com/mrkwnzl/cyphersystem-foundryvtt/releases).
+
 ## Support and staying up-to-date
 
 I appreciate any feedback and questions. You can reach me on Discord (@mrkwnzl#7407). If the Cypher System game system makes your games more accessible and fun, I’m grateful for your support:
