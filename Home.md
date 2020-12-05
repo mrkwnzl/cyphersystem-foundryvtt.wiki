@@ -1,1 +1,11 @@
-Welcome to the Cypher System for Foundry VTT wiki!
+Welcome to the wiki of the Cypher System for Foundry VTT! Here you find explanations and usage examples for each of the different actor types, how to set up the macros, and tips and tricks.
+
+For a user manual for Foundry VTT, see the official homepage, the official Foundry VTT Discord Server, or the Foundry VTT wiki.
+
+## Support and staying up-to-date
+
+I appreciate any feedback and questions. You can reach me on Discord (@mrkwnzl#7407). If the Cypher System game system makes your games more accessible and fun, I’m grateful for your support:
+
+<a href="https://www.buymeacoffee.com/mrkwnzl" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" height="40"></a>
+
+On this Buy Me A Coffee page I also have a blog, where I post update notices. You can follow me there (you don’t have to pay for that) to get the newest release notes.
