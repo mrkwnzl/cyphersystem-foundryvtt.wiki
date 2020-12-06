@@ -15,10 +15,11 @@
 * [d6/d10/d20/d100]()
 * [Recovery Roll]()
 * [Spend Effort]()
+* [Item Macros]()
 * [All-in-One Roll]()
 * [All-in-One Template]()
 
 ## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
 * [Recommended Modules]()
-* [Sorting & Categorizing items (Skill, Abilities, Equipment)]()
+* [Sorting & Categorizing Items (Skills, Abilities, Equipment)]()
 * [Templates for Actors & Items]()
