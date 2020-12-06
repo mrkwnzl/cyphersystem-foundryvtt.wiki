@@ -18,4 +18,6 @@ If you turn this setting on, all roll macros will calculate the effective diffic
 
 Normally, Item Macros (macros created by dragging items unto the macro bar) are Quick Roll macros (macros that roll immediately) with some additional information in the chat output. For example, a skill macro will take the skill level into account and tell you that a roll is eased by 1 or two steps when the skill is trained or specialized, respectively. Ability macros will tell you the cost (but will not automatically subtract the cost from the character; use the All-in-One template if you want that kind of automation) and roll.
 
-If you turn this setting on, item macros are not Quick Roll macros, but All-in-One Roll macros. That means that the All-in-One Roll dialog opens when you use the Item Macros, where the information that is displayed normally is pre-set in the dialog. For example, a skill macro will pre-select the skill level of the skill, while an ability macro will pre-enter the cost into the cost field. 
+If you turn this setting on, item macros are not Quick Roll macros, but All-in-One Roll macros. That means that the All-in-One Roll dialog opens when you use the Item Macros, where the information that is displayed normally is pre-set in the dialog. For example, a skill macro will pre-select the skill level of the skill, while an ability macro will pre-enter the cost into the cost field.
+
+![](https://github.com/mrkwnzl/cyphersystem-foundryvtt/raw/master/screenshots/all-in-one_dialog.png)
