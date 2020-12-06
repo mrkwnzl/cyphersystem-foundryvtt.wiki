@@ -11,12 +11,12 @@
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Quick Roll]()
-* [Eased/Hindered Rolls]()
+* [Eased/Hindered Roll]()
+* [All-in-One Roll]()
 * [d6/d10/d20/d100]()
 * [Recovery Roll]()
 * [Spend Effort]()
 * [Item Macros]()
-* [All-in-One Roll]()
 * [All-in-One Template]()
 
 ## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
