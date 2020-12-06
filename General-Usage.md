@@ -2,7 +2,7 @@
 
 I try to make the character sheet as flexibly usable as possible. That means that I don’t put an emphasis on automating a lot of processes and  calculations. But on the other hand, that allows the players and GMs to use the character sheet almost (if not exactly) like a paper character sheet at a physical table. For example, on the character sheet, there is space for abilities. If you use the optional rules for Spellcasting, there is no separate space for spells. But that’s okay, spells are just abilities with an additional rule (a recovery roll needs to be spend or it takes a lot longer to cast the spell), and since there are no automations for abilities, nothing stops players to just use lists spells along with abilities. That principle applies to the whole system.
 
-In my own games, I use a rather [skeuomorph](https://en.wikipedia.org/wiki/Skeuomorph) approach to virtual gaming, where I don’t use pre-made maps, but instead a literal virtual table top. Here’s a screenshot of my setup:
+In my own games, I use a rather [skeuomorph](https://en.wikipedia.org/wiki/Skeuomorph) approach to virtual gaming, where I don’t use pre-made maps, but instead a literal virtual table top. I play virtually almost the same way as I do at the physical table. Here’s a screenshot of my setup:
 
 ![](https://github.com/mrkwnzl/cyphersystem-foundryvtt/raw/master/screenshots/tabletop.png)
 
