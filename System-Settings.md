@@ -10,7 +10,7 @@ Usually, the steps eased or hindered on a roll macro don’t change what difficu
 
 There is a common house rule, however, which skips the step of determining the difficulty before the role. In this case, the steps eased or hindered are added or subtracted, respectively, from the beaten difficulty. This is what I call “effective difficulty.” For example, if you attempt a task that is eased by two steps, and you roll a 6 (which normally beats difficulty 2), the roll macro tells you that the difficulty is eased by 2 steps and that you beat difficulty *4 (2+2)*.
 
-![https://github.com/mrkwnzl/cyphersystem-foundryvtt/raw/master/screenshots/macro_roll_6_eased_2_effective.png]()
+![](https://github.com/mrkwnzl/cyphersystem-foundryvtt/raw/master/screenshots/macro_roll_6_eased_2_effective.png)
 
 If you turn this setting on, all roll macros will calculate the effective difficulty.
 
