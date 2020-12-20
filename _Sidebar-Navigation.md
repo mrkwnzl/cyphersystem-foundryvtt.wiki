@@ -19,6 +19,10 @@
 * [Item Macros]()
 * [All-in-One Template]()
 
+## [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
+* [Actors]()
+* [Macros]()
+
 ## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
 * [Recommended Modules]()
 * [Sorting & Categorizing Items (Skills, Abilities, Equipment)]()
