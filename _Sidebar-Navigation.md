@@ -11,13 +11,13 @@
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Quick Roll]()
+* [Quick Roll (All-in-One Template)]()
 * [Eased/Hindered Roll]()
 * [All-in-One Roll]()
 * [d6/d10/d20/d100]()
 * [Recovery Roll]()
 * [Spend Effort]()
 * [Item Macros]()
-* [All-in-One Template]()
 
 ## [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
 * [Actors]()
