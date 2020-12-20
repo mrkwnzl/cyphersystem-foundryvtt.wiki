@@ -24,6 +24,6 @@
 * [Macros]()
 
 ## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
-* [Recommended Modules]()
+* [Recommended Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-Modules)
 * [Sorting & Categorizing Items (Skills, Abilities, Equipment)]()
 * [Templates for Actors & Items]()
