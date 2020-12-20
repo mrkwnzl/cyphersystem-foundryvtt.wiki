@@ -1,4 +1,5 @@
-## [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
+## Cypher System for Foundry VTT Wiki
+* [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
 * [General Usage](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage)
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
 
