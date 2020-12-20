@@ -2,21 +2,31 @@ These are modules that work well with the Cypher System, in alphabetical order:
 
 ## Dice So Nice!
 
-[Description]
+This module adds 3D dice to Foundry VTT.
 
-[Foundry-Page]() | [GitHub-Page]()
+[Foundry-Page](https://foundryvtt.com/packages/dice-so-nice/) | [GitLab-Page](https://gitlab.com/riccisi/foundryvtt-dice-so-nice)
 
 ## Game-icons.net
 
-[Description]
+This module adds all (or almost all) icons from game-icons.net to the user data in the file picker. Almost all icons in Foundry and the Cypher System game system are from there. You can use these icons and it will blend right in!
 
-[Foundry-Page]() | [GitHub-Page]()
+[Foundry-Page](https://foundryvtt.com/packages/game-icons-net/) | [GitHub-Page](https://github.com/datdamnzotz/icons/blob/master/README-FoundryVTT.md)
 
 ## Journal Templates
 
-[Description]
+With Journal Templates you can create your own templates for all editors in Foundry VTT. You can use this to add templates for PCs’ notes or NPC descriptions.
 
-[Foundry-Page]() | [GitHub-Page]()
+Let me know if you have made a useful template you want to share. We’ll add it to a list here.
+
+[Foundry-Page](https://foundryvtt.com/packages/journal-templates/) | [GitHub-Page](https://github.com/pumbers/journal-templates)
+
+## PDFoundry
+
+With PDFoundry you can add PDFs as Journal entries. I use it for Cypher System rulebooks, so that I can share specific pages with the players and the players can browse the rules on their own.
+
+Players cannot download the PDFs, only view.
+
+[Foundry-Page](https://foundryvtt.com/packages/pdfoundry/) | [GitHub-Page](https://github.com/Djphoenix719/PDFoundry)
 
 ## Rounded Distance for Measured Templates
 
