@@ -1,6 +1,6 @@
 In Foundry, an [Actor](https://foundryvtt.com/article/actors/) is anything that (1) can be represented by a Token on the map, and (2) hold [Items](https://foundryvtt.com/article/items/).
 
-In the Cypher System game system, there are five different types of Actors.
+In the Cypher System game system, there are five different types of Actors. Each Actor type has its own wiki page with screenshots and further information.
 
 1. [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet): This is the Actor type for player characters.
 
