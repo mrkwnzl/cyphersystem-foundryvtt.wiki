@@ -16,7 +16,9 @@ You can customize the basic info in the settings. You can activate an **addition
 
 In the Skills tab, all the PC’s skills are listed. This list is sorted alphabetically by default, but you can set it to sort by skill rating first, and alphabetically second.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_skill_tab.png" width=500px><img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_skill_tab_sorted.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_skill_tab.png" width=500px>
+
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_skill_tab_sorted.png" width=500px>
 
 ## Combat Tab
 
