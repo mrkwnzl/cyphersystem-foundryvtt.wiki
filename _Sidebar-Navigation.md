@@ -1,6 +1,6 @@
-## Cypher System for Foundry VTT Wiki
-* [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
+## [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
 * [General Usage](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage)
+* [Getting Started](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Getting-Started)
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
