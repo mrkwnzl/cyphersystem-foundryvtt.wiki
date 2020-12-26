@@ -4,7 +4,7 @@
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
-* [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet)
+* [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
 * [NPC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Actor-Sheet)
 * [Companion](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Actor-Sheet)
 * [Community](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Actor-Sheet)
