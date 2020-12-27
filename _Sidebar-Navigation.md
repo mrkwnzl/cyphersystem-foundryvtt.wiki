@@ -2,6 +2,7 @@
 * [General Usage](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage)
 * [Getting Started](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Getting-Started)
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
+* [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
@@ -19,11 +20,6 @@
 * [Recovery Roll]()
 * [Spend Effort]()
 * [Item Macros]()
-
-## [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
-* [Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors-Compendium)
-* [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros-Compendium)
-* [Scenes](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Scenes-Compendium)
 
 ## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
 * [Recommended Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-Modules)
