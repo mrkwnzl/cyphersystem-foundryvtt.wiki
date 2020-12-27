@@ -1,6 +1,6 @@
 The PC sheet consists of the basic information in the sheet header and tabs for Skills, Combat, Abilities, Equipment, Notes, and Settings. All list items can be clicked to reveal the description of the item. If you ctrl-click, the description will be send to the chat instead.
 
-Below, you find info about the [Unmasked mode]() and [creating macros from list items]().
+Below, you find info about the [Unmasked mode](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#general-settings) and [creating macros from list items]().
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_sheet.png" width=500px>
 
