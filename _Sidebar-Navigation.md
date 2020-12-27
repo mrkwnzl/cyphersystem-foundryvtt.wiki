@@ -12,8 +12,8 @@
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Quick Roll]()
-* [Quick Roll (All-in-One Template)]()
-* [Eased/Hindered Roll]()
+* [Eased/Hindered Quick Roll]()
+* [Quick Roll Template]()
 * [All-in-One Roll]()
 * [d6/d10/d20/d100]()
 * [Recovery Roll]()
@@ -21,9 +21,9 @@
 * [Item Macros]()
 
 ## [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
-* [Actors]()
-* [Macros]()
-* [Scenes]()
+* [Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors-Compendium)
+* [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros-Compendium)
+* [Scenes](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Scenes-Compendium)
 
 ## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
 * [Recommended Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-Modules)
