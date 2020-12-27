@@ -12,6 +12,8 @@ The NPC actor type is for all NPCs and creatures. Double-clicking the actor in t
 
 NPC tokens are not linked to the actor data. The health bar and the level are automatically assigned to the resource bars of the tokens, but by default only visible to the GM.
 
+If you add an NPC to the Combat Tracker, its initiative is not rolled, but based on its level instead (level × 3). Note that if you roll for initiative, 0.5 will be subtracted from the result. This is because on a tie, PCs go first. This will only show up in the chat, the result in the Combat Tracker will round up to the actual value. Since NPCs all act on the same initiative, a NPC stand-in token can be found in the [Actors Compendium]().
+
 ## Companion (Predation)
 
 The Companion actor type is for Companions from Predation. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Companion sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet). The token data is linked to the actor data by default. As with NPCs, health and level are assigned to the resource bars of the token. Companions can hold equipment items.
