@@ -86,4 +86,4 @@ In the Notes tab, you find a text field for any notes you might want to add to t
 
 ## Creating Macros from List Items
 
-You can drag & drop all list items unto the Macro Bar (skills, attacks, abilities, equipment). See [Item Macros]() for more information.
+You can drag & drop all list items unto the Macro Bar (skills, attacks, abilities, equipment) to create Quick Roll macros. With the system setting “Item Macros Use All-in-One Dialog,” the All-in-One dialog is used instead, where the relevant fields are populated automatically. See [Item Macros]() for more information.
