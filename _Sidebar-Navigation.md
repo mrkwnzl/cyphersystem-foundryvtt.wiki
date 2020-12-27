@@ -5,10 +5,10 @@
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
-* [NPC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Actor-Sheet)
-* [Companion](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Actor-Sheet)
-* [Community](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Actor-Sheet)
-* [Token](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Actor-Sheet)
+* [NPC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Sheet)
+* [Companion Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet)
+* [Community Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Sheet)
+* [Token Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet)
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Quick Roll]()
