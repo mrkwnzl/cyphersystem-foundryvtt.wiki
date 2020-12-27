@@ -1,13 +1,31 @@
-In Foundry, an [Actor](https://foundryvtt.com/article/actors/) is anything that (1) can be represented by a Token on the map, and (2) hold [Items](https://foundryvtt.com/article/items/).
+In Foundry, an [actor](https://foundryvtt.com/article/actors/) is anything that (1) can be represented by a token on the map, and (2) hold [items](https://foundryvtt.com/article/items/).
 
-In the Cypher System game system, there are five different types of Actors. Each Actor type has its own wiki page with screenshots and further information.
+In the Cypher System game system, there are five different types of actors. Each actor type has its own wiki page with screenshots and further information.
 
-1. [PC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet): This is the Actor type for player characters.
+## PC
 
-2. [NPC](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Actor-Sheet): The Actor type for all NPCs and creatures.
+The PC actor type is meant for player characters. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet). The token data is automatically linked to the actor.
 
-3. [Companion (Predation)](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Actor-Sheet): The Actor type for Companions from Predation.
+## NPC
 
-4. [Community (Numenera Destiny)](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Actor-Sheet): This Actor type is for Communities that use the community rules from Numenera Destiny.
+The NPC actor type is for all NPCs and creatures. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [NPC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Sheet). NPCs come with a highly reduced data set. Only the level, the current and maximum Health values, Damage, and Armor are stored as numerical values in the data of the actor. All the other stats are stored as text in the Notes. NPCs can hold equipment items for loot.
 
-5. [Token](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Actor-Sheet): The Token Actor is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene. I use them for XP, to count ammo, and Cyphers. You can see a screenshot of that in the [General Usage](https://foundryvtt.com/article/items/) section. Tokens have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker](https://foundryvtt.com/article/combat/).
+NPC tokens are not linked to the actor data. The health bar and the level are automatically assigned to the resource bars of the tokens, but by default only visible to the GM.
+
+## Companion (Predation)
+
+The Companion actor type is for Companions from Predation. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Companion Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet). The token data is linked to the actor data by default. As with NPCs, health and level are assigned to the resource bars of the token. Companions can hold equipment items.
+
+## Community (Numenera Destiny)
+
+The Community actor type is for Communities that use the community rules from Numenera Destiny. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Community Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Sheet). The token data is linked to the actor data by default.
+
+## Token
+
+The Token actor type is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene (I really should have called those “Marker.”). I use them for XP, to count ammo, and Cyphers. You can see a screenshot of that in use in the [General Usage](https://foundryvtt.com/article/items/) section. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Tokens Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet) Tokens have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker](https://foundryvtt.com/article/combat/) (see blow).
+
+### Tokens as Counters and Effect Trackers
+
+By default, Tokens that have been added to the Combat Tracker decrease their quantity by one when they receive initiative. This can be deactivated and set to increase the quantity on initiative in the [Tokens Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet). In the Combat Tracker Settings, you can set the tracked resource to “quantity.value” to have the quantity displayed directly in the combatants list.
+
+This can be used to either have a timer, for example to see when an effect ends or when an event takes place (“the bomb explodes in 5 rounds”), or to count rounds after an event.
