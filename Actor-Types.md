@@ -20,9 +20,13 @@ If you add an NPC to the Combat Tracker, its initiative is not rolled, but based
 
 The Companion actor type is for Companions from Predation. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Companion sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet). The token data is linked to the actor data by default. As with NPCs, health and level are assigned to the resource bars of the token. Companions can hold equipment items.
 
+The player of the Companion should have ownership of the actor. Depending on how you play, the owner of the companion (in-game) should have observer permission. This way, the player of the companion can fully play them, while the owner can still open the character sheet. Use limited permission for the companion if you use token vision and don’t want the owner to see what the companion sees.
+
 ## Community (Numenera Destiny)
 
 The Community actor type is for Communities that use the community rules from Numenera Destiny. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Community sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Sheet). The token data is linked to the actor data by default.
+
+I have made good experiences to just give all players ownership permission to communities, but you might want to limit that to limited or observer permission. Note that then the players can’t edit the community sheet.
 
 ## Token
 
