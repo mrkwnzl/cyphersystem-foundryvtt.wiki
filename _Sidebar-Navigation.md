@@ -3,6 +3,8 @@
 * [Getting Started](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Getting-Started)
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
 * [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
+* [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
+* [Recommended Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-Modules)
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
@@ -20,9 +22,3 @@
 * [Recovery Roll]()
 * [Spend Effort]()
 * [Item Macros]()
-
-## [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
-* [Recommended Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-Modules)
-* [Sending the Description of Skills, Abilities, and Equipment to the Chat]()
-* [Sorting & Categorizing Skills, Abilities, and Equipment]()
-* [Templates for Actors & Items]()
