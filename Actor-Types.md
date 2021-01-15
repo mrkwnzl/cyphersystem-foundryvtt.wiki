@@ -30,7 +30,7 @@ I have made good experiences to just give all players ownership permission to co
 
 ## Token
 
-The Token actor type is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene (I really should have called those “Marker.”). I use them for XP, to count ammo, and Cyphers. You can see a screenshot of that in use in the [General Usage [↗︎]](https://foundryvtt.com/article/items/) section. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Token sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet) Tokens have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker](https://foundryvtt.com/article/combat/) (see blow).
+The Token actor type is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene (I really should have called those “Marker.”). I use them for XP, to count ammo, and Cyphers. You can see a screenshot of that in use in the [General Usage](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage) section. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Token sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet) Tokens have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker](https://foundryvtt.com/article/combat/) (see blow).
 
 ### Tokens as Counters and Effect Trackers
 
