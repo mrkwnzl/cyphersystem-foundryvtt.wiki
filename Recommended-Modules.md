@@ -1,5 +1,9 @@
 These are modules that work well with the Cypher System, in alphabetical order:
 
+## Bar Brawl
+
+[Foundry-Page](https://foundryvtt.com/packages/barbrawl/) | [GitLab-Page](https://gitlab.com/woodentavern/foundryvtt-bar-brawl)
+
 ## Dice So Nice!
 
 This module adds 3D dice to Foundry VTT.
