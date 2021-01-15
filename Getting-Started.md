@@ -1,6 +1,6 @@
 ## Installing the System
 
-You can install the system in the Foundry Game System menu and create a world for that system, as described in the [Foundry VTT Knowledge Base](https://foundryvtt.com/article/tutorial/).
+You can install the system in the Foundry Game System menu and create a world for that system, as described in the [Foundry VTT Knowledge Base [↗︎]](https://foundryvtt.com/article/tutorial/).
 
 ## Preparing the Tabletop Scene
 
@@ -18,7 +18,7 @@ Alternatively, you can drag & drop the macros right from the compendium unto the
 
 Now that the scene is set and the dice are ready, you can create your first character. Go to the Actor tab in the sidebar and select “Create Actor.” You can then select what kind of actor you want to create. Since you’ll create a character, select “PC,” and enter their name. Double clicking the actor in the sidebar will bring up the [character sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Actor-Sheet).
 
-One thing you might want to do after creating the character is to prepare the Prototype Token. You can do that by selecting “Prototype Token” in the title bar of the character sheet. There you can set the defaults for the token when you drag & drop the character unto the scene. You find the details explained in the [Foundry VTT Knowledge Base](https://foundryvtt.com/article/tokens/). Perhaps most importantly, as I have selected some defaults I find useful for Cypher already, is to set a token image as that does not get set automatically.
+One thing you might want to do after creating the character is to prepare the Prototype Token. You can do that by selecting “Prototype Token” in the title bar of the character sheet. There you can set the defaults for the token when you drag & drop the character unto the scene. You find the details explained in the [Foundry VTT Knowledge Base [↗︎]](https://foundryvtt.com/article/tokens/). Perhaps most importantly, as I have selected some defaults I find useful for Cypher already, is to set a token image as that does not get set automatically.
 
 ## Using the System
 
