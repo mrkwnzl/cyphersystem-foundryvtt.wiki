@@ -66,6 +66,7 @@ In the Notes tab, you find a text field for any notes you might want to add to t
 * **Bonus to Initiative Rolls:** Here you can add a bonus or malus to the initiative roll in the combat tracker. This is to support the optional rule in Cypher to act in order of the initiative roll result. Add -3/3/6 for inability/trained/specialized in initiative rolls.
 * **Additional Sentence Field:** This add another text field next to your focus. Use this for your domain in Gods of the Fall, your race in Shotguns & Sorcery, or the flavor of your type. You can rename this field.
 * **Additional Pool:** This adds a fourth pool to your stat pools. This one doesn’t have an Edge, though. Use this for Luck, Determination, or the Datasphere. You can rename this pool.
+* **Hide Archive:** List items (skills, attacks, armor, abilities, equipment, etc.) can be archived. In that case, the item is moved to the end of the list and greyed out. With this setting, archived items are hidden instead.
 
 ### Skills Tab
 
