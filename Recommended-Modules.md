@@ -4,19 +4,19 @@ These are modules that work well with the Cypher System, in alphabetical order:
 
 [Description]
 
-[Foundry-Page](https://foundryvtt.com/packages/barbrawl/) | [GitLab-Page](https://gitlab.com/woodentavern/foundryvtt-bar-brawl)
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/barbrawl/) | [GitLab-Page [↗︎]](https://gitlab.com/woodentavern/foundryvtt-bar-brawl)
 
 ## Dice So Nice!
 
 This module adds 3D dice to Foundry VTT.
 
-[Foundry-Page](https://foundryvtt.com/packages/dice-so-nice/) | [GitLab-Page](https://gitlab.com/riccisi/foundryvtt-dice-so-nice)
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/dice-so-nice/) | [GitLab-Page [↗︎]](https://gitlab.com/riccisi/foundryvtt-dice-so-nice)
 
 ## Game-icons.net
 
 This module adds all (or almost all) icons from game-icons.net to the user data in the file picker. Almost all icons in Foundry and the Cypher System game system are from there. You can use these icons and it will blend right in!
 
-[Foundry-Page](https://foundryvtt.com/packages/game-icons-net/) | [GitHub-Page](https://github.com/datdamnzotz/icons/blob/master/README-FoundryVTT.md)
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/game-icons-net/) | [GitHub-Page [↗︎]](https://github.com/datdamnzotz/icons/blob/master/README-FoundryVTT.md)
 
 ## Journal Templates
 
@@ -24,7 +24,7 @@ With Journal Templates you can create your own templates for all editors in Foun
 
 Let me know if you have made a useful template you want to share. We’ll add it to a list here.
 
-[Foundry-Page](https://foundryvtt.com/packages/journal-templates/) | [GitHub-Page](https://github.com/pumbers/journal-templates)
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/journal-templates/) | [GitHub-Page [↗︎]](https://github.com/pumbers/journal-templates)
 
 ## PDFoundry
 
@@ -32,16 +32,16 @@ With PDFoundry you can add PDFs as Journal entries. I use it for Cypher System r
 
 Players cannot download the PDFs, only view.
 
-[Foundry-Page](https://foundryvtt.com/packages/pdfoundry/) | [GitHub-Page](https://github.com/Djphoenix719/PDFoundry)
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/pdfoundry/) | [GitHub-Page [↗︎]](https://github.com/Djphoenix719/PDFoundry)
 
 ## Rounded Distance for Measured Templates
 
 [Description]
 
-[Foundry-Page]() | [GitHub-Page]()
+[Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
 
 ## Token Tooltip Alt
 
 [Description]
 
-[Foundry-Page]() | [GitHub-Page]()
+[Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
