@@ -2,6 +2,8 @@ These are modules that work well with the Cypher System, in alphabetical order:
 
 ## Bar Brawl
 
+[Description]
+
 [Foundry-Page](https://foundryvtt.com/packages/barbrawl/) | [GitLab-Page](https://gitlab.com/woodentavern/foundryvtt-bar-brawl)
 
 ## Dice So Nice!
