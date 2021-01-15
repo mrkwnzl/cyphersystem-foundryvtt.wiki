@@ -1,6 +1,6 @@
 Welcome to the wiki of the Cypher System for Foundry VTT! Here you find explanations and usage examples for each of the different [actor types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types), how to set up and use the [macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros), and [tips and tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks).
 
-For a user manual or general support for Foundry VTT, see the [official homepage](https://foundryvtt.com/kb/), the [official Foundry VTT Discord Server](https://discord.gg/foundryvtt), or the [Foundry VTT wiki](https://foundryvtt.wiki/en/home).
+For a user manual or general support for Foundry VTT, see the [official homepage [↗︎]](https://foundryvtt.com/kb/), the [official Foundry VTT Discord Server [↗︎]](https://discord.gg/foundryvtt), or the [Foundry VTT wiki [↗︎]](https://foundryvtt.wiki/en/home).
 
 ## Change log
 
