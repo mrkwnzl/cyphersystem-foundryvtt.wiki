@@ -1,10 +1,22 @@
-These are modules that work well with the Cypher System, in alphabetical order:
+# Recommended Modules
+
+I recommend to use these modules with the Cypher System. While not strictly necessary, they deliver Cypher-specific functionality.
 
 ## Bar Brawl
 
 [Description]
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/barbrawl/) | [GitLab-Page [↗︎]](https://gitlab.com/woodentavern/foundryvtt-bar-brawl)
+
+## Rounded Distance for Measured Templates
+
+[Description]
+
+[Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
+
+# Useful Modules
+
+These modules are nice to have. In my opinion, they improve the gaming experience with Foundry VTT playing Cypher, but they are by no means necessary.
 
 ## Dice So Nice!
 
@@ -33,12 +45,6 @@ With PDFoundry you can add PDFs as Journal entries. I use it for Cypher System r
 Players cannot download the PDFs, only view.
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/pdfoundry/) | [GitHub-Page [↗︎]](https://github.com/Djphoenix719/PDFoundry)
-
-## Rounded Distance for Measured Templates
-
-[Description]
-
-[Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
 
 ## Token Tooltip Alt
 
