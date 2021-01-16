@@ -1,5 +1,5 @@
 ## [Home](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki)
-* [General Usage](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage)
+* [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles)
 * [Getting Started](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Getting-Started)
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
 * [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
