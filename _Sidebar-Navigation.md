@@ -4,7 +4,7 @@
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
 * [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
 * [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
-* [Recommended Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-Modules)
+* [Recommended & Useful Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-&-Useful-Modules)
 
 ## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
