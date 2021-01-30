@@ -2,7 +2,7 @@ The PC sheet consists of the basic information in the sheet header and tabs for 
 
 Below, you find info about the [Unmasked mode](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#general-settings) and [creating macros from list items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#creating-macros-from-list-items).
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_sheet.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_sheet.png" width=500px>
 
 ## Basic Info
 
@@ -10,21 +10,21 @@ In the upper half of the character sheet, you’ll find all the PC’s basic inf
 
 You can customize the basic info in the settings. You can activate an **additional sentence field**. This can be used for the Dominion of the PC in Gods of the Fallen, a race descriptor, or to specify the PC’s type’s flavor. You can also activate an **additional Pool**, for example when using the Lucky descriptor.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_header_options.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_header_options.png" width=500px>
 
 ## Skills Tab
 
 In the Skills tab, all the PC’s skills are listed. This list is sorted alphabetically by default, but you can set it to sort by skill rating first, and alphabetically second.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_skill_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_skill_tab.png" width=500px>
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_skill_tab_sorted.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_skill_tab_sorted.png" width=500px>
 
 ## Combat Tab
 
 In the Combat tab, all the combat relevant information is listed. By default, these are Damage Track & Recovery Rolls, Attacks, and Armor sections.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_combat_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_combat_tab.png" width=500px>
 
 In the **Damage Track**, you can set the PC to being *hale*, *impaired*, *debilitated, and, for completeness’ sake, *dead*. If the PC is **impaired**, the Speed Effort penalty is taken into accounts in the [All-in-One macros](). If the PC is **debilitated**, you can’t use the All-in-One macros since the PC cannot take any actions. If you need to make a roll while being debilitated, use a [Quick Roll macro]() instead. 
 
@@ -36,27 +36,27 @@ When you deactivate **Armor**, its values are not included in the totals. The ar
 
 In the settings, you can add two more sections to the Combat tab. In the **Lasting Damage** section, you can enter lasting damage effects (most prominently used by Vurt; see Cypher System Rulebook Revised, p. 436). In the **Ammo** section, you can tally all our ammo.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_combat_tab_options.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_combat_tab_options.png" width=500px>
 
 ## Abilities Tab
 
 In the Abilities tab, all the PC’s abilities are listed.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_abilities_tab_show_description.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_abilities_tab_show_description.png" width=500px>
 
 ## Equipment Tab
 
 In this tab, all your equipment, gear, and other possessions are listed. In the settings, you can add sections for **currency**, **Cyphers**, **Artifacts**, **Oddities**, and **crafting material**.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_equipment_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_equipment_tab.png" width=500px>
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/pc_equipment_tab_cyphers_artifacts.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_equipment_tab_cyphers_artifacts.png" width=500px>
 
 ## Notes Tab
 
 In the Notes tab, you find a text field for any notes you might want to add to the PC.
 
-<img src="https://github.com/mrkwnzl/cyphersystem-foundryvtt/raw/master/screenshots/pc_notes_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_notes_tab.png" width=500px>
 
 ## Settings Tab
 
