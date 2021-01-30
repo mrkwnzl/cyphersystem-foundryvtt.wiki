@@ -6,6 +6,10 @@
 
 
 
+## Macro buttons on the character sheet
+
+
+
 ## Sending the Description of Skills, Abilities, and Equipment to the Chat
 
 
