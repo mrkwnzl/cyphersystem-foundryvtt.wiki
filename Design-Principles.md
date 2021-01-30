@@ -4,7 +4,7 @@ I try to make the character sheet as flexibly usable as possible. That means tha
 
 In my own games, I use a rather [skeuomorph [↗︎]](https://en.wikipedia.org/wiki/Skeuomorph) approach to virtual gaming, where I don’t use pre-made maps, but instead a literal virtual table top. I play virtually almost the same way as I do at the physical table. Here’s a screenshot of my setup:
 
-![](https://github.com/mrkwnzl/cyphersystem-foundryvtt/raw/master/screenshots/tabletop.png)
+![](https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/tabletop.png)
 
 There I have a virtual table top, with a battle map similar to the one I use physically where I draw the scene with the drawing tools.
 
