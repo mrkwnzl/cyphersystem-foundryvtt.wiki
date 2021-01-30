@@ -1,6 +1,6 @@
 The NPC sheet consists of the basic information (Name, Level, Health, Damage, and Armor) in the sheet header and tabs for Description, Inventory and Settings. All list items can be clicked to reveal the description of the item. If you ctrl-click, the description will be send to the chat instead.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/npc_sheet.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/npc_sheet.png" width=500px>
 
 ## Description Tab
 
