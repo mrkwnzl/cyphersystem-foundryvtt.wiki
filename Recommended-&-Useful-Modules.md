@@ -8,7 +8,7 @@ I recommend to use these modules with the Cypher System. While not strictly nece
 
 Bar Brawl allows an arbitrary amount of customizable resource bars for tokens. If you have this module installed and activated, this modules is pre-configured. PC tokens have their Pools added automatically, so that all three Pools have a bar on the token. NPC and Companion tokens have a health bar pre-configured. In the module settings, numbers on the bars can be activated.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/master/screenshots/bar_brawl_bars.jpg" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/bar_brawl_bars.jpg" width=500px>
 
 ### Rounded Distance for Measured Templates
 
