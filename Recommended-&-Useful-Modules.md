@@ -14,7 +14,9 @@ Bar Brawl allows an arbitrary amount of customizable resource bars for tokens. I
 
 [Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
 
-[Description]
+This module lets you define certain steps for the Measurement Templates. This can be used to define immediate, short, and long distances. Use these settings:
+
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/rounded_distances.png" width=500px>
 
 ## Useful Modules
 
