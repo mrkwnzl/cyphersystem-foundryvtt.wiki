@@ -1,4 +1,4 @@
-There are basically three types of macros in the Cypher system: (1) Quick roll macros, (2) roll dialog macros, and (3) function macros.
+There are basically three types of macros in the Cypher system: (1) quick roll macros, (2) roll dialog macros, and (3) function macros.
 
 ## Overview
 
