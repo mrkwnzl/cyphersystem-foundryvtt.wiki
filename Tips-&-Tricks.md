@@ -6,7 +6,7 @@
 
 
 
-## Macro buttons on the character sheet
+## Macro Buttons on Character Sheets
 
 
 
