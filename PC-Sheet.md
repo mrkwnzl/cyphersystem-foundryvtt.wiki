@@ -1,6 +1,6 @@
 The PC sheet consists of the basic information in the sheet header and tabs for Skills, Combat, Abilities, Equipment, Notes, and Settings. All list items can be clicked to reveal the description of the item. If you ctrl-click, the description will be send to the chat instead.
 
-Below, you find info about the [Unmasked mode](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#general-settings) and [creating macros from list items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#creating-macros-from-list-items).
+Below, you find info about the [Unmasked mode](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#general-settings) and [creating macros from list items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#tabs-item-macros-descriptions-and-the-archive).
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_sheet.png" width=500px>
 
@@ -75,7 +75,7 @@ In the Notes tab, you find a text field for any notes you might want to add to t
 
 ### General Settings
 
-* **Game Mode:** Here you can choose between the default Cypher System and Unmasked. If you choose Unmasked, The Mask and Teen Sheet gets activated. Your character defaults to the mask form, but you’ll find a switch next to your character name where you can switch to the teen form. Your pools, skills, Combat Sheet, and abilities get replaced with the ones from the teen. You still only have shared recovery rolls, though, as per the rules.
+* **Game Mode:** Here you can choose between the default Cypher System and Unmasked. If you choose Unmasked, The Mask and Teen Sheet gets activated. Your character defaults to the mask form, but you’ll find a switch next to your character name where you can switch to the teen form. Your pools, skills, combat tab, and abilities get replaced with the ones from the teen. You still only have shared recovery rolls, though, as per the rules.
 * **Bonus to Initiative Rolls:** Here you can add a bonus or malus to the initiative roll in the combat tracker. This is to support the optional rule in Cypher to act in order of the initiative roll result. Add -3/3/6 for inability/trained/specialized in initiative rolls.
 * **Additional Sentence Field:** This add another text field next to your focus. Use this for your domain in Gods of the Fall, your race in Shotguns & Sorcery, or the flavor of your type. You can rename this field.
 * **Additional Pool:** This adds a fourth pool to your stat pools. This one doesn’t have an Edge, though. Use this for Luck, Determination, or the Datasphere. You can rename this pool.
@@ -97,7 +97,3 @@ In the Notes tab, you find a text field for any notes you might want to add to t
 * **Currency:** This adds a currency field in the Equipment Tab. Select how many units of currency you need. You can rename the currency for your game.
 * **Hide Currency Names (Tooltip-only Mode):** This hides the names of the currency units, but will show up in a tooltip if you hover over the field. Activate this if you want to have more space in the tab available.
 * **Cyphers, Artifacts, Oddities, and Crafting Material:** This adds lists for cyphers, artifacts, oddities, and crafting material in the Equipment Tab. Use this if your game has these. You can rename the crafting material to something fitting for your game.
-
-## Creating Macros from List Items
-
-You can drag & drop all list items unto the Macro Bar (skills, attacks, abilities, equipment) to create Quick Roll macros. With the system setting “Item Macros Use All-in-One Dialog,” the All-in-One dialog is used instead, where the relevant fields are populated automatically. See [Item Macros]() for more information.
