@@ -16,7 +16,7 @@ Alternatively, you can drag & drop the macros right from the compendium unto the
 
 ## Customizing Macros
 
-
+The [All-in-One Roll]() macro and [Item Roll]() macro can be customized so that different defaults can be used. The [Quick Roll (All-in-One Template)]() is designed so that you can create your own roll macro and automate most aspects of a roll, much like you do with the All-in-One Roll macro, but without the dialog. Refer to the specific macro sections for an explanation on how to customize the macros.
 
 ## Writing Your Own Macros
 
