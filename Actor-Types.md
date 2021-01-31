@@ -14,7 +14,7 @@ NPC tokens are not linked to the actor data. The health bar and the level are au
 
 ### NPCs, Combat, and Initiative
 
-If you add an NPC to the Combat Tracker, its initiative is not rolled, but based on its level instead (level × 3). Note that if you roll for initiative, 0.5 will be subtracted from the result. This is because on a tie, PCs go first. This will only show up in the chat, the result in the Combat Tracker will round up to the actual value. Since NPCs all act on the same initiative, a NPC stand-in token can be found in the [Actors Compendium]().
+If you add an NPC to the Combat Tracker, its initiative is not rolled, but based on its level instead (level × 3). Note that if you roll for initiative, 0.5 will be subtracted from the result. This is because on a tie, PCs go first. This will only show up in the chat, the result in the Combat Tracker will round up to the actual value. Since NPCs all act on the same initiative, an NPC stand-in token can be found in the [Actors Compendium]().
 
 ## Companion (Predation)
 
