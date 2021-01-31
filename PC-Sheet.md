@@ -15,13 +15,13 @@ You can also activate an **additional sentence field** (**3**). This can be used
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_header_options.png" width=500px>
 
-## Tabs
+## Tabs, Items Descriptions, and Archived Items
 
 Below the basic info is the tab area, with various tabs for further info. See below for specific explanations. Mostly, the content of the tabs are lists for skills, attacks, abilities, and equipment. List items can be dragged unto the macro bar to create [Item Macros]().
 
-List items can be archived, which will send the item to the bottom of the list and grey it out. If you want to delete an item permanently, hold ctrl/cmd while archiving or unarchiving the item. Archiving can be used to show which items the PC does not have current access to. Equipment, weapons, and armor might be temporarily left in the quarters. When playing The Strange, different Recursions give access to different abilities, which can temporarily be archived to signify that an ability is not available in the current Recursion.
+All list items can have a description, which can be shown in the list by clicking on the item name. When you ctrl/cmd-click the name of an item, the description will be sent to the chat instead.
 
-You can hide archived items in the settings tab.
+List items can be archived, which will send the item to the bottom of the list and grey it out. If you want to delete an item permanently, hold ctrl/cmd while archiving or unarchiving the item. Archiving can be used to show which items the PC does not have current access to. Equipment, weapons, and armor might be temporarily left in the quarters. When playing The Strange, different Recursions give access to different abilities, which can temporarily be archived to signify that an ability is not available in the current Recursion. You can hide archived items in the settings tab.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/archived_items.png" width=500px>
 
