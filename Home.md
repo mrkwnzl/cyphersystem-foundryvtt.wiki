@@ -2,6 +2,10 @@ Welcome to the wiki of the Cypher System for Foundry VTT! Here you find explanat
 
 For a user manual or general support for Foundry VTT, see the [official homepage [↗︎]](https://foundryvtt.com/kb/), the [official Foundry VTT Discord Server [↗︎]](https://discord.gg/foundryvtt), or the [Foundry VTT wiki [↗︎]](https://foundryvtt.wiki/en/home).
 
+### Work in Progress
+
+The wiki is slowly, and sometimes even steadily, build. Most of the basic structure is already there, but lots of the content is missing. Let me know if you want to help!
+
 ### Nomenclature
 
 “Cypher System”, or “Cypher” for short, refers to the ruleset used by Numenera, Cypher System, The Strange, and other games.
