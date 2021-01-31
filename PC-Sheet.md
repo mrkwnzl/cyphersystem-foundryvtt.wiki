@@ -6,11 +6,24 @@ Below, you find info about the [Unmasked mode](https://github.com/mrkwnzl/cypher
 
 ## Basic Info
 
-In the upper half of the character sheet, you’ll find all the PC’s basic info. Character sentence at the top, advancements, and game stats and Pools. When clicking the circled arrow icon, the advancements are reset and the Pools replenished. Note that lasting damage (see below) is not taken into account when resetting the Pools.
+In the upper half of the character sheet, you’ll find all the PC’s basic info. Character sentence at the top, advancements, and game stats and Pools. 
 
-You can customize the basic info in the settings. You can activate an **additional sentence field**. This can be used for the Dominion of the PC in Gods of the Fallen, a race descriptor, or to specify the PC’s type’s flavor. You can also activate an **additional Pool**, for example when using the Lucky descriptor.
+Some values need frequent and quick changes, such as the pools and the XP (**1**). These values have up and down buttons, which will increase or decrease the Pools by one. When you hold ctrl/cmd while clicking, the values are increased/decreased by ten instead. The pools Might, Speed, and Intellect can be reset by clicking the labels, which will set the current value to the maximum pool value.
+
+You can customize the basic info in the settings. You can activate an **additional Pool**, for example when using the Lucky descriptor (**2**).
+You can also activate an **additional sentence field** (**3**). This can be used for the Dominion of the PC in Gods of the Fallen, a race descriptor, or to specify the PC’s type’s flavor.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_header_options.png" width=500px>
+
+## Tabs
+
+Below the basic info is the tab area, with various tabs for further info. See below for specific explanations. Mostly, the content of the tabs are lists for skills, attacks, abilities, and equipment. List items can be dragged unto the macro bar to create [Item Macros]().
+
+List items can be archived, which will send the item to the bottom of the list and grey it out. If you want to delete an item permanently, hold ctrl/cmd while archiving or unarchiving the item. Archiving can be used to show which items the PC does not have current access to. Equipment, weapons, and armor might be temporarily left in the quarters. When playing The Strange, different Recursions give access to different abilities, which can temporarily be archived to signify that an ability is not available in the current Recursion.
+
+You can hide archived items in the settings tab.
+
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/archived_items.png" width=500px>
 
 ## Skills Tab
 
