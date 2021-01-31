@@ -6,7 +6,7 @@ For a user manual or general support for Foundry VTT, see the [official homepage
 
 You can find the change log of the latest release on the [GitHub release page](https://github.com/mrkwnzl/cyphersystem-foundryvtt/releases).
 
-## Support and Staying Up-to-date
+## Support and Staying Up-to-Date
 
 I appreciate any feedback and questions. You can reach me on Discord (@mrkwnzl#7407). If the Cypher System game system makes your games more accessible and fun, I’m grateful for your support:
 
