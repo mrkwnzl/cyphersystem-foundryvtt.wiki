@@ -15,8 +15,8 @@
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Quick Roll]()
-* [Eased/Hindered Quick Roll]()
-* [Quick Roll Template]()
+* [Eased/Hindered Roll]()
+* [Quick Roll (All-in-One Template)]()
 * [All-in-One Roll]()
 * [d6/d10/d20/d100]()
 * [Recovery Roll]()
