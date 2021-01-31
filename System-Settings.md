@@ -1,4 +1,4 @@
-There are two system settings in the Cypher System. You can reach them via Game Settings > Configure Settings > System Settings.
+There are three system settings in the Cypher System. You can reach them via Game Settings > Configure Settings > System Settings.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/system_settings.png" width=500px>
 
@@ -21,3 +21,7 @@ Normally, Item Macros (macros created by dragging items unto the macro bar) are 
 If you turn this setting on, item macros are not Quick Roll macros, but All-in-One Roll macros. That means that the All-in-One Roll dialog opens when you use the Item Macros, where the information that is displayed normally is pre-set in the dialog. For example, a skill macro will pre-select the skill level of the skill, while an ability macro will pre-enter the cost into the cost field.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/all-in-one_dialog.png" width=500px>
+
+## Show Welcome Message
+
+By default, a welcome message, which includes links to this wiki and Github, is sent to the chat each time you open your world. By disabling this option, no message is getting sent.
