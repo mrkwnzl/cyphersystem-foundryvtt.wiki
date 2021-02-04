@@ -4,7 +4,7 @@ You can install the system in the Foundry Game System menu and create a world fo
 
 ## Preparing the Tabletop Scene
 
-When you first open your world, it is blank. You can create characters and items, but you can’t use any tokens without [setting up a scene](https://foundryvtt.com/article/scenes/) first. If you want a tabletop as a scene, [as I do in my games](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage), go to the Compendium tab in the sidebar and select “Cypher System Scenes.” There you find the scene “Tabletop,” which you can import to your game by right-clicking and selecting “Import Entry.” You can then select and modify the scene in the Scene tab in the sidebar.
+When you first open your world, it is blank. You can create characters and items, but you can’t use any tokens without [setting up a scene [↗︎]](https://foundryvtt.com/article/scenes/) first. If you want a tabletop as a scene, [as I do in my games](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage), go to the Compendium tab in the sidebar and select “Cypher System Scenes.” There you find the scene “Tabletop,” which you can import to your game by right-clicking and selecting “Import Entry.” You can then select and modify the scene in the Scene tab in the sidebar.
 
 ## Preparing Dice Macros
 
