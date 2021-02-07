@@ -25,9 +25,9 @@ This is what the HTML-Editor looks like:
 
 ### Creating Macros in the Description
 
-1. Create a macro by dragging the item in question unto the macro bar.
+1. Create a macro by dragging the item in question onto the macro bar.
 2. Open the sheet of the item.
-3. Open the editor of the item and drag the macro unto the editor. The automatic link has been created.
+3. Open the editor of the item and drag the macro onto the editor. The automatic link has been created.
 4. Open the HTML mode of the editor with the `<>` button.
 5. Write this HTML: `<a class="entity-link" data-entity="Macro" data-id="[MACRO ID]">[TITLE]</a>`
 6. Replace `[MACRO ID]` and `[TITLE]` with the macro id from the automatically created link and whatever title you like. Note: Keep the quotation marks around the macro id!
@@ -38,7 +38,7 @@ This is what the HTML editor looks like:
 
 <img width="500" src="https://user-images.githubusercontent.com/40534855/106351875-43d20b00-62df-11eb-9405-a302f5b52eeb.png">
 
-The first line is the automatically created link, second one is the HTML link. With that, you can create your own macros for all kinds of stuff and put the buttons unto the sheet. Create a macro to spend Pool points and put the button into the description of an ability. Create a skill roll macro which also includes easements from power shifts and create one button for the skill alone and one for its use including the power shift. Use the All-in-One template to create multiple defaults for different situations and put multiple of those into abilities, skills, attacks, or equipment.
+The first line is the automatically created link, second one is the HTML link. With that, you can create your own macros for all kinds of stuff and put the buttons onto the sheet. Create a macro to spend Pool points and put the button into the description of an ability. Create a skill roll macro which also includes easements from power shifts and create one button for the skill alone and one for its use including the power shift. Use the All-in-One template to create multiple defaults for different situations and put multiple of those into abilities, skills, attacks, or equipment.
 
 This is what it will look like on the character sheet:
 
