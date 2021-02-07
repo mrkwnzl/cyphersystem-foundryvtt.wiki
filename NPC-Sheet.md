@@ -8,7 +8,7 @@ In the Description tab, you’ll find a template for the default entries of NPCs
 
 ## Inventory Tab
 
-All kinds of equipment, Cyphers, Artifacts, Oddities, and crafting material can be put into an NPCs inventory. You can use this for loot, which you then can simply drag & drop unto a PC sheet. By default, only the equipment list is activated. Other lists can be activated in the Settings tab.
+All kinds of equipment, Cyphers, Artifacts, Oddities, and crafting material can be put into an NPCs inventory. You can use this for loot, which you then can simply drag & drop onto a PC sheet. By default, only the equipment list is activated. Other lists can be activated in the Settings tab.
 
 ## Settings Tab
 
