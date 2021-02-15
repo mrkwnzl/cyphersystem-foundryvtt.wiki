@@ -6,7 +6,7 @@
 * [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks)
 * [Recommended & Useful Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-&-Useful-Modules)
 
-## [Actor Types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
+## [Actor](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types)
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
 * [NPC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Sheet)
 * [Companion Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet)
