@@ -10,6 +10,20 @@ Bar Brawl allows an arbitrary amount of customizable resource bars for tokens. I
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/bar_brawl_bars.jpg" width=500px>
 
+### Drag Ruler
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/drag-ruler/) | [GitLab-Page [↗︎]](https://github.com/manuelVo/foundryvtt-drag-ruler)
+
+Drag Ruler shows a ruler when you drag tokens around the map. This is pre-configured to show the Cypher distances:
+
+| Distance  | Color  |
+| :---:     | :---:  |
+| Immediate | blue   |
+| Short     | green  |
+| Long      | yellow |
+| Very long | red    |
+| Beyond    | black  |
+
 ### Rounded Distance for Measured Templates
 
 [Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
