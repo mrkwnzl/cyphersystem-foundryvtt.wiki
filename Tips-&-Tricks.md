@@ -8,7 +8,7 @@ You can find an explanation of how to drag & drop items between actors [here](ht
 
 ## Copy & Pasting from a PDF
 
-
+[to do]
 
 ## Macros and Roll Buttons on Character Sheets (in the Description of Items)
 
@@ -56,6 +56,8 @@ When you ctrl/cmd-click the name of an item, the description will be sent to the
 
 ## Sorting & Categorizing Skills, Abilities, and Equipment
 
-
+[to do]
 
 ## Templates for Actors & Items
+
+[to do]
