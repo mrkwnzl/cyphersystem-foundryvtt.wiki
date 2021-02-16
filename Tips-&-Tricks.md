@@ -1,6 +1,10 @@
 ## Archiving List Items
 
+You can find an explanation about archiving list items [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#tabs-item-macros-descriptions-and-the-archive).
 
+## Dragging & Dropping Items Between Actors
+
+You can find an explanation of how to drag & drop items between actors [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors#dragging--dropping-items-between-actors).
 
 ## Copy & Pasting from a PDF
 
@@ -48,7 +52,7 @@ You can remove the first line (the automatically created link) safely and replac
 
 ## Sending the Description of Skills, Abilities, and Equipment to the Chat
 
-
+When you ctrl/cmd-click the name of an item, the description will be sent to the chat instead of showing the description on the character sheet.
 
 ## Sorting & Categorizing Skills, Abilities, and Equipment
 
