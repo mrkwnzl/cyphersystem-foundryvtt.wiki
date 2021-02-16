@@ -12,7 +12,7 @@ Bar Brawl allows an arbitrary amount of customizable resource bars for tokens. I
 
 ### Drag Ruler
 
-[Foundry-Page [↗︎]](https://foundryvtt.com/packages/drag-ruler/) | [GitLab-Page [↗︎]](https://github.com/manuelVo/foundryvtt-drag-ruler)
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/drag-ruler/) | [GitHub-Page [↗︎]](https://github.com/manuelVo/foundryvtt-drag-ruler)
 
 Drag Ruler shows a ruler when you drag tokens around the map. This is pre-configured to show the Cypher distances:
 
