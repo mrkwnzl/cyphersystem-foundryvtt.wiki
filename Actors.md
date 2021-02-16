@@ -1,6 +1,6 @@
 In Foundry, an [actor [↗︎]](https://foundryvtt.com/article/actors/) is anything that (1) can be represented by a token on the map, and (2) hold [items [↗︎]](https://foundryvtt.com/article/items/).
 
-In the Cypher System game system, there are five different types of actors. Each actor type has its own wiki page with screenshots and further information. Below, you also find information about [dragging & dropping items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors#dragging--dropping-items-between-actors) onto and between actors.
+In the Cypher System game system, there are five different types of actors. Each actor type has its own wiki page with screenshots and further information. Below, you also find an explanation for [dragging & dropping items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors#dragging--dropping-items-between-actors) onto and between actors.
 
 ## PC
 
