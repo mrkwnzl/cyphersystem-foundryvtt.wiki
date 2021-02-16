@@ -16,13 +16,10 @@ Bar Brawl allows an arbitrary amount of customizable resource bars for tokens. I
 
 Drag Ruler shows a ruler when you drag tokens around the map. This is pre-configured to show the Cypher distances:
 
-| Distance  | Color  |
-| :---:     | :---:  |
-| Immediate | blue   |
-| Short     | green  |
-| Long      | yellow |
-| Very long | red    |
-| Beyond    | black  |
+| Distance  | Immediate  | Short  | Long   | Very long | Beyond |
+| :---:     | :---:      | :---:  | :---:  | :---:     | :---:  |
+| **Color** | blue       | green  | yellow | red       | black  |
+
 
 ### Rounded Distance for Measured Templates
 
@@ -63,9 +60,3 @@ Let me know if you have made a useful template you want to share. We’ll add it
 With PDFoundry you can add PDFs as Journal entries. I use it for Cypher System rulebooks, so that I can share specific pages with the players and the players can browse the rules on their own.
 
 Players cannot download the PDFs, only view.
-
-### Token Tooltip Alt
-
-[Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
-
-[Description]
