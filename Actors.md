@@ -49,3 +49,7 @@ If you hold ctrl while dropping the item (this is true for macOS as well) you ca
 * When holding ctrl while dropping items that do have a quantity value (equipment, crafting material, and ammo), you’ll get asked how many of them you want to move to the other actor. The amount is then subtracted from the original actor. Note that you can’t move more items than the original actors has. The item never gets archived or deleted this way, even when the quantity of the original hits 0.
 
 * When holding ctrl while dropping items that do have an empty quantity value (equipment, crafting material, and ammo), meaning that the quantity field on the sheet is empty and does not contain a number (not even “0”), you can simply specify how many of the item gets added to the receiving character. This is especially useful when you want to have items in the sidebar that can be added to characters unrestricted.
+
+### Trading Between Players
+
+Players can only drag & drop items between actors they own. That means that players can’t trade their items easily unless all players own all characters. A workaround would be a trading actor which is owned by all players. A Token actor (Trade) for that purpose can be found in the marker compendium. Example: If player A wants to give an item to player B, A would give it to the Trade actor first, and B would then take that item from the Trade actor.
