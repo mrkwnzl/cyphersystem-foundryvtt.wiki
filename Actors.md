@@ -1,6 +1,18 @@
-In Foundry, an [actor](https://foundryvtt.com/article/actors/) is anything that (1) can be represented by a token on the map, and (2) hold [items](https://foundryvtt.com/article/items/).
+In Foundry, an [actor [↗︎]](https://foundryvtt.com/article/actors/) is anything that (1) can be represented by a token on the map, and (2) hold [items [↗︎]](https://foundryvtt.com/article/items/).
 
 In the Cypher System game system, there are five different types of actors. Each actor type has its own wiki page with screenshots and further information.
+
+## Dragging & Dropping Items Between Actors
+
+You can drag & drop all items between actors and from the item sidebar onto an actor. How exactly this works depends on the type of item, but generally the original stays on the original actor and if the receiving character already has an item of that name and type, it can’t be duplicated. Items that have a quantity value (equipment, crafting material, and ammo) will get their quantity increased by the quantity of the origin item.
+
+If you hold ctrl while dropping the item (this is true for macOS as well) you can move the item, that is, it get’s removed from the original actor. What it means to have an item removed depends on the item being dragged:
+
+* When holding ctrl while dropping items that don’t have a quantity value (e. g. skills, abilities, cyphers, artifacts), you’ll get asked what you want to do with the original item. You can archive or delete it.
+
+* When holding ctrl while dropping items that do have a quantity value (equipment, crafting material, and ammo), you’ll get asked how many of them you want to move to the other actor. The amount is then subtracted from the original actor. Note that you can’t move more items than the original actors has. The item never gets archived or deleted this way, even when the quantity of the original hits 0.
+
+* When holding ctrl while dropping items that do have an empty quantity value (equipment, crafting material, and ammo), meaning that the quantity field on the sheet is empty and does not contain a number (not even “0”), you can simply specify how many of the item gets added to the receiving character. This is especially useful when you want to have items in the sidebar that can be added to characters unrestricted.
 
 ## PC
 
