@@ -42,7 +42,7 @@ This can be used to either have a timer, for example to see when an effect ends 
 
 You can drag & drop all items between actors and from the item sidebar onto an actor to duplicate that item on the receiving character. How exactly this works depends on the type of item, but generally the original stays on the original actor and if the receiving character already has an item of that name and type, it can’t be duplicated. Items that have a quantity value (equipment, crafting material, and ammo) will get their quantity increased by the quantity of the origin item.
 
-If you hold ctrl while dropping the item (this is true for macOS as well) you can move the item, that is, it get’s removed from the original actor. What it means to have an item removed depends on the item being dragged:
+If you hold ctrl while dropping the item (this is true for macOS as well) you can move the item, that is, it gets removed from the original actor. What it means to have an item removed depends on the item being dragged:
 
 * When holding ctrl while dropping items that don’t have a quantity value (e. g. skills, abilities, cyphers, artifacts), you’ll get asked what you want to do with the original item. You can archive or delete it.
 
