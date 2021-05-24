@@ -12,7 +12,7 @@
 * [NPC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Sheet)
 * [Companion Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet)
 * [Community Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Sheet)
-* [Token Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet)
+* [Marker Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Marker-Sheet)
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Quick Roll]()
