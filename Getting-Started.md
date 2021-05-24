@@ -22,7 +22,7 @@ One thing you might want to do after creating the character is to prepare the Pr
 
 ## Using the System
 
-Refer to other sections of the Wiki for additional explanations on how to use the system. Most notably, check out the [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks) section with some of the less salient features and best practice examples, the [overview over the actor types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Types), and the explanations of the [various macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros).
+Refer to other sections of the Wiki for additional explanations on how to use the system. Most notably, check out the [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips-&-Tricks) section with some of the less salient features and best practice examples, the [overview over the actor types](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors), and the explanations of the [various macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros).
 
 ## Adding Other Modules
 
