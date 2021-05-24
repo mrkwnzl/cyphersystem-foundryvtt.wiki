@@ -20,9 +20,17 @@ The wiki is slowly, and sometimes even steadily, build. Most of the basic struct
 
 You can find the change log of the latest release on the [GitHub release page](https://github.com/mrkwnzl/cyphersystem-foundryvtt/releases).
 
-## Support and Staying Up-to-Date
+## Support & Community
 
-I appreciate any feedback and questions. You can reach me on Discord (@mrkwnzl#7407). If the Cypher System game system makes your games more accessible and fun, I’m grateful for your support:
+The [Cypher FVTT Dev Discord](https://discord.gg/C5zGgtyhwa) is where the development of the system is coordinated and its future discussed, but anyone is welcome to join and share best practices, ask questions on how to use the system, and share self-created resources for your games.
+
+You can also reach me on the [official Foundry Discord](https://discord.gg/foundryvtt) or via Discord DM: @mrkwnzl#7407.
+
+Last, but not least, you can ask questions, file bug reports, and request features on [GitHub](https://github.com/mrkwnzl/cyphersystem-foundryvtt/issues/new/choose).
+
+## Buy Me A Coffee
+
+If the Cypher System for Foundry VTT makes your games more accessible and fun, I’m grateful for a coffee:
 
 <a href="https://www.buymeacoffee.com/mrkwnzl" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-blue.png" alt="Buy Me A Coffee" height="40"></a>
 
