@@ -28,13 +28,13 @@ The Community actor type is for Communities that use the community rules from Nu
 
 I have made good experiences to just give all players ownership permission to communities, but you might want to limit that to limited or observer permission. Note that then the players can’t edit the community sheet.
 
-## Token
+## Marker
 
-The Token actor type is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene (I really should have called those “Marker.”). I use them for XP, to count ammo, and Cyphers. You can see a screenshot of that in use in the [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) section. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Token sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet) Tokens have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker](https://foundryvtt.com/article/combat/) (see blow).
+The Marker actor type is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene. I use them for XP, to count ammo, and Cyphers. You can see a screenshot of that in use in the [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) section. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Marker sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Marker-Sheet) Marker have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker](https://foundryvtt.com/article/combat/) (see blow).
 
-### Tokens as Counters and Effect Trackers
+### Marker as Counters and Effect Trackers
 
-By default, Tokens that have been added to the Combat Tracker decrease their quantity by one when they receive initiative. This can be deactivated and set to increase the quantity on initiative in the [Tokens Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Token-Sheet). In the Combat Tracker Settings, you can set the tracked resource to “quantity.value” to have the quantity displayed directly in the combatants list.
+By default, Marker that have been added to the Combat Tracker decrease their quantity by one when they receive initiative. This can be deactivated and set to increase the quantity on initiative in the [Marker Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Marker-Sheet). In the Combat Tracker Settings, you can set the tracked resource to “quantity.value” to have the quantity displayed directly in the combatants list.
 
 This can be used to either have a timer, for example to see when an effect ends or when an event takes place (“the bomb explodes in 5 rounds”), or to count rounds after an event.
 
