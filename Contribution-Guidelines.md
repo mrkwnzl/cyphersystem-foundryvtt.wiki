@@ -8,4 +8,4 @@ If you want to help shape the Cypher system by contributing code, that’s very 
 
 4. I’m not vain when it comes to the coding style (although I’d prefer if you tried to keep it consistent with my style), but I’m also a relative beginner, so I want to make sure I understand your code. I’m still having some difficulties reading nested code and shortcuts (like the arrow functions or terinary operators, though it’s getting better), so please try to avoid that where it can sensibly avoided.
 
-5. Create a pull request for each feature to the develop branch. Pull requests that target the main branch will be deleted with the request for a new pull request targeting the develop branch.
+5. Create a pull request for each feature to the develop branch. Pull requests that target the main branch will be closed with the request for a new pull request targeting the develop branch.
