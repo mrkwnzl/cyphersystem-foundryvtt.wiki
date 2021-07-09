@@ -8,6 +8,8 @@ Setting up a game seems a bit overwhelming at first, but I tried to make that fi
 
 ### Work in Progress
 
+**This wiki is currently a bit outdated. There have been a few changes in the system and the documentation can’t keep up.** 
+
 The wiki is slowly, and sometimes even steadily, build. Most of the basic structure is already there, but lots of the content is missing. Let me know if you want to help!
 
 ### Nomenclature
