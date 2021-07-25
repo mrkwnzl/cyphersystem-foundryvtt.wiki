@@ -1,10 +1,10 @@
+Item macros are created by dragging items from a character sheet onto the hotbar. The resulting macros are roll macros for these items, and as such can only be used by the actor the item belongs to. By default, these are quick roll macros, skipping the All-in-One roll dialog, unless this has been changed in the system settings.
+
 ***
 
 **Note:** This has changed in v1.21.0. See [Item Macros before v1.21.0](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros-Before-v1.21.0) for more information if you are using an earlier version or if you have item macros from earlier versions.
 
 ***
-
-Item macros are created by dragging items from a character sheet onto the hotbar. The resulting macros are roll macros for these items, and as such can only be used by the actor the item belongs to. By default, these are quick roll macros, skipping the All-in-One roll dialog, unless this has been changed in the system settings.
 
 Item macros work the same as the All-in-One roll macro or the optional roll buttons on the character sheets, meaning that pool point costs are calculated automatically using the same modifiers as the All-in-One roll macro. The values are used either from (1) the macro itself or (2) the roll button defaults (if the item has those) or the system default (if the item doesn’t). Only items that have a roll button have roll button defaults, so items that do not have a roll button on the character sheet either use the values specified in the macro or the system defaults. Specifically, this means:
 
