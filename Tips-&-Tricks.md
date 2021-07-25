@@ -4,7 +4,7 @@ You can find an explanation about archiving list items [here](https://github.com
 
 ## Dragging & Dropping Items Between Actors
 
-You can find an explanation of how to drag & drop items between actors [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors#dragging--dropping-items-between-actors).
+You can find an explanation of how to drag & drop items between actors [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Moving-Items-Between-Actors).
 
 ## Copy & Pasting from a PDF
 
