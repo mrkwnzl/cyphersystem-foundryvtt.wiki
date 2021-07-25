@@ -10,17 +10,9 @@
 
 ## [Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors)
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
-* [NPC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Sheet)
-* [Companion Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet)
-* [Community Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Sheet)
-* [Marker Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Marker-Sheet)
+
+## [Items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Items)
+* [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Sheets)
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
-* [Quick Roll]()
-* [Eased/Hindered Roll]()
-* [Quick Roll (All-in-One Template)]()
-* [All-in-One Roll]()
-* [d6/d10/d20/d100]()
-* [Recovery Roll]()
-* [Spend Effort]()
 * [Item Macros]()
