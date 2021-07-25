@@ -14,7 +14,7 @@ You can use the old ones, but they probably have different values from the ones 
 
 **Example:** You have created a skill macro prior to v1.21.0, the macro has a skill level of “practiced” specified, but it wasn’t used. So if you actually had a skill level of “trained” in this skill, the roll macro would use “trained,” even though “practiced” was specified in the macro. After v1.21.0, if you use the same macro, the value of “practiced” is prioritized over the value of the item, so the macro would use “practiced” instead of “trained.”
 
-This works similarly with (teen) attack, (teen) abilities, and power shifts, which each had values taken form the item sheet and ignored the values specified in the macro, which is now reversed.
+This works similarly with (teen) attacks, (teen) abilities, and power shifts, which each had values taken form the item sheet and ignored the values specified in the macro, which is now reversed.
 
 ## Why was this changed at all?
 
