@@ -12,7 +12,8 @@
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
 
 ## [Items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Items)
-* [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Sheets)
+* [Item Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Sheets)
+* [Moving Items Between Actors]()
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Item Macros]()
