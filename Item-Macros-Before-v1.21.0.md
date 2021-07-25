@@ -1,4 +1,4 @@
-In versions before v1.21.0, item macros worked differently from the way they are working from v1.21.0 onward. Specifically, the priority of the values for item macros were reversed from how it’s described [here](Item Macros). In practice, that means:
+In versions before v1.21.0, item macros worked differently from the way they are working from v1.21.0 onward. Specifically, the priority of the values for item macros were reversed from how it’s described [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros). In practice, that means:
 
 - (Teen) skills, power shifts, (teen) attacks, and (teen) abilities use the values specified on the item sheet. For values not specified in the item sheet, the ones specified in the macros are used. Values that are taken from the item sheet cannot be overwritten in the macro.
 
