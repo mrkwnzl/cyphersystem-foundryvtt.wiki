@@ -1,12 +1,56 @@
-There are basically three types of macros in the Cypher system: (1) quick roll macros, (2) roll dialog macros, and (3) function macros.
+There are basically three types of macros in the Cypher system already prepared for use in your game: (1) roll macros, (2) utility macros, and (3) secret settings. The macros are found in a compendium each. There’s another type of macro, item macros, which are not found in the compendia, but are created by dragging items onto the hotbar.
 
-## Overview
+## Roll Macros
 
-**Quick roll macros** are roll macros that you click once, and it just rolls with the specified parameters. Quick Roll, Quick Roll (All-in-One Template), d6 Roll, d10 Roll, d20 Roll, d100 Roll and Recovery Roll are all quick roll macros. Item macros are quick roll macros as well, unless the system setting “Item Macros Use All-in-One Dialog” is set.
+Roll macros are there for various dice rolls. This includes:
 
-**Roll dialog macros** are macros which will open up a dialog where you can then specify some parameters. The All-in-One Roll macro opens up a dialog where you can specify all the possible parameters. The Eased/Hindered Roll macros simply allow to specify by how many steps a roll is eased or hindered, but otherwise work just like the Quick Roll macro. Item macros are roll dialog macros only when the system setting “Item Macros Use All-in-One Dialog” is set.
+- **Simple Dice:** Macros for simple d6, d10, d20, and d100 rolls. You can use these, for example, for rolling on tables, recovery rolls, or depletion rolls.
 
-**Function macros** are macros that serve a different purpose than rolling dice. As of now, only the Spend Effort macro is included.
+- **Quick Roll:** This is a quick stat roll without any modifiers. Just use the macro and see the stat roll result. There is also a quick roll template, which can be used to add some information, pool cost, and difficulty modifier to a quick roll.
+
+- **Eased/Hindered Roll:** These macros are the same as quick roll macros, but with a dialog where you can enter by how many steps the roll is eased or hindered.
+
+- **All-in-One Roll:** This is a macro that opens up the All-in-One roll dialog, where you can modify about any aspect of a stat roll, including Effort, pool point cost, and damage. Within the macro (by editing it), different defaults can be set for the macro.
+
+- **Defense Rolls:** There are three defense rolls prepared for each stat. These are based on the All-in-One roll macro and serve as an example of a modified macro with different defaults.
+
+- **Recovery Roll:** This is a quick recovery roll, using the roll formula defined on the character sheet. Note that this only rolls the die, you have to add the pool points to the pools yourself.
+
+## Utility Macros
+
+Utility macros are macros with which you can interact with the values of actors or the world. These include:
+
+- **Archive/Unarchive Items with [Tag]:**
+
+- **Count Quantity:** 
+
+- **Propose an Intrusion:**
+
+- **Quick Change Values:**
+
+- **Spend Effort:**
+
+- **Translate to [Recursion]:** 
+
+## Secret Settings
+
+These macros are for some minor settings and interacting with other modules. In order to keep the system and its options as slim as possible, these options have been moved to macros. Most of you won’t need these macros on a regular basis, but for people who really want something to work a little bit differently, these macros are handy. The names of the macros are prefixed with its scope in brackets. For example, [World] is used for world-wide settings, while [Actor] applies to single actors and [Module] is used for macros that interact with certain modules. They include:
+
+- **[Actor] Toggle Armor in Inventory of non-PC Actors:**
+
+- **[Actor] Toggle Attacks in Inventory of non-PC Actors:**
+
+- **[Module: Bar Brawl] Reset All Token Settings:**
+
+- **[Module: Drag Ruler] Reset All Token Settings:**
+
+- **[Module: Drag Ruler] Toggle Drag Ruler for Token:**
+
+- **[World] Change Symbol for Fractions:** 
+
+## Item Macros
+
+
 
 ## Setting Up Macros
 
@@ -17,6 +61,3 @@ Alternatively, you can drag & drop the macros right from the compendium onto the
 ## Customizing Macros
 
 The [All-in-One Roll]() macro and [Item Roll]() macro can be customized so that different defaults can be used. The [Quick Roll (All-in-One Template)]() is designed so that you can create your own roll macro and automate most aspects of a roll, much like you do with the All-in-One Roll macro, but without the dialog. Refer to the specific macro sections for an explanation on how to customize the macros.
-
-## Writing Your Own Macros
-
