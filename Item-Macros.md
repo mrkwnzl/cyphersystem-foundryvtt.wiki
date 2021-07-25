@@ -2,7 +2,7 @@ Item macros are created by dragging items from a character sheet onto the hotbar
 
 ***
 
-**Note:** This has changed in v1.21.0. See [Item Macros before v1.21.0](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros-Before-v1.21.0) for more information if you are using an earlier version or if you have item macros from earlier versions.
+**Note:** This has changed in v1.21.0. See [Item Macros Before v1.21.0](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros-Before-v1.21.0) for more information if you are using an earlier version or if you have item macros from earlier versions.
 
 ***
 
