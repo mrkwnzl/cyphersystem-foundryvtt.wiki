@@ -17,6 +17,6 @@
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Roll Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros)
-* [Utility Macros]()
-* [Secret Settings]()
+* [Utility Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Utility-Macros)
+* [Secret Setting Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Secret-Setting-Macros)
 * [Item Macros]()
