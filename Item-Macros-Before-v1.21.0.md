@@ -6,7 +6,7 @@ In versions before v1.21.0, item macros worked differently from the way they are
 
 There are no system defaults in version prior to v1.21.0.
 
-## What Does This Mean If I Have Updated to v1.21.0 And Have Old Item Macros?
+## What does this mean for me if I have updated to v1.21.0 and have old item macros?
 
 If you have updated to v1.21.0 and have old item macros, I recommend deleting the old ones and create new ones. 
 
@@ -16,7 +16,7 @@ You can use the old ones, but they probably have different values from the ones 
 
 This works similarly with (teen) attack, (teen) abilities, and power shifts, which each had values taken form the item sheet and ignored the values specified in the macro, which is now reversed.
 
-## Why Was This Changed At All?
+## Why was this changed at all?
 
 In v1.20.0 roll buttons were introduced for (teen) skills, power shifts, (teen) attacks, and (teen) abilities, which included a way to change the values of the roll button on the item sheet. If you were using both the roll buttons and item macros, it has become confusing where you should change the values, and if you were using item macros, some values had to be changed in the item sheet while others had to be changed in the macro, and some values changed in the macro still used the ones specified on the item sheet. In other words, it was a mess. 
 
