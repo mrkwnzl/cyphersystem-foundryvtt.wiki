@@ -13,6 +13,8 @@ Below the pools are quick control buttons (**1**) to quickly decrease, increase,
 You can customize the basic info in the settings. You can activate an **additional Pool**, for example when using the Lucky descriptor (**2**).
 You can also activate an **additional sentence field** (**3**). This can be used for the Dominion of the PC in Gods of the Fallen, a race descriptor, or to specify the PC’s type’s flavor.
 
+When the setting for roll buttons on the character sheet is enabled, various roll buttons appear on the sheet (**4**). If you alt-click the button, the [All-in-One dialog](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#all-in-one-roll) opens up.
+
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_header_options.png" width=500px>
 
 ## Tabs, Item Macros, Descriptions, and the Archive
