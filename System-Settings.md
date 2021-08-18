@@ -12,13 +12,17 @@ There is a common house rule, however, which skips the step of determining the d
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/macro_roll_6_eased_2_effective.png" width=500px>
 
-If you turn this setting on, all roll macros will calculate the effective difficulty.
+If you turn this setting on, all roll macros and roll buttons will calculate the effective difficulty.
 
-## Item Macros Use All-in-One Dialog
+## Roll Buttons on Character Sheets
 
-Normally, Item Macros (macros created by dragging items onto the macro bar) are Quick Roll macros (macros that roll immediately) with some additional information in the chat output. For example, a skill macro will take the skill level into account and tell you that a roll is eased by 1 or two steps when the skill is trained or specialized, respectively. Ability macros will tell you the cost (but will not automatically subtract the cost from the character; use the All-in-One template if you want that kind of automation) and roll.
+This setting will enable roll buttons on PC character sheets. These roll buttons have the same functionality as item macros. The defaults for these rolls can be set for each item using the item settings on the item sheets.
 
-If you turn this setting on, item macros are not Quick Roll macros, but All-in-One Roll macros. That means that the All-in-One Roll dialog opens when you use the Item Macros, where the information that is displayed normally is pre-set in the dialog. For example, a skill macro will pre-select the skill level of the skill, while an ability macro will pre-enter the cost into the cost field.
+## Use All-in-One Dialog as Default
+
+Normally, roll buttons and item macros (macros created by dragging items onto the macro bar) are quick rolls (macros that roll immediately) with some additional information in the chat output. For example, a skill roll will take the skill level into account and tell you that a roll is eased by 1 or two steps when the skill is trained or specialized, respectively. 
+
+You can open up the All-in-One dialog by holding alt while using a roll button or item macro. This setting reverts that behavior so that clicking the roll button or item macro brings up the All-in-One dialog while alt-clicking quick rolls.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/all-in-one_dialog.png" width=500px>
 
