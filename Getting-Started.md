@@ -6,13 +6,13 @@ You can install the system in the Foundry Game System menu and create a world fo
 
 When you first open your world, it is blank. You can create characters and items, but you can’t use any tokens without [setting up a scene [↗︎]](https://foundryvtt.com/article/scenes/) first. If you want a tabletop as a scene, [as I do in my games](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/General-Usage), go to the Compendium tab in the sidebar and select “Cypher System Scenes.” There you find the scene “Tabletop,” which you can import to your game by right-clicking and selecting “Import Entry.” You can then select and modify the scene in the Scene tab in the sidebar.
 
+## Preparing System Settings
+
+You can customize the system in the [system settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings), especially if you want some more automation in form of roll buttons in your games, or if you play with the popular house rule of not decreasing the difficulty *before* you roll, but instead add or subtract easements and hindrances, respectively, to the difficulty you have beaten *after* the roll (which I call “effective difficulty”).
+
 ## Preparing Dice Macros
 
-The character sheet does not come with any dice functionality. This is because there are multiple preferences that people have for their VTT, and my way of accommodating that is by moving all the dice and other automations you might want to the macros. In order to use the macros I prepared, you need to import them from the compendium to the world.
-
-Go the the Compendium tab in the sidebar and select “Cypher System Macros.” There you find a number of macros, which are explained in more detail in the [Macro section](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros). If you right-click a macro and select “Import Entry,” the macro gets copied into the Macros Directory of the world. You can access that by clicking the small folder icon to the left of your Macro Bar. In order for your players to be able to use the macros in the Macros Directory you need to give your players the proper permission for each macro. You can do that by right-clicking the macro, select “Configure Permission,” and then give all players any permission (Limited works, if you don’t want that the players edit the macros). From there, you can drag & drop the macros onto the Macro Bar.
-
-Alternatively, you can drag & drop the macros right from the compendium onto the macro bar. The players can do that as well, so there’s no need for giving any permissions. Note that all macros will be in the Macros Directory of the GM, so if all your players have the Quick Roll macro dragged from the compendium onto the Macro Bar, the GM will have one Quick Roll macro for each player in their Macros Directory.
+The system comes with various macros to make your game a little easier. Refer to the [macro section](With the system setting “Use All-in-One Dialog as Default,” the All-in-One dialog is used instead, where the relevant fields are populated automatically.) for more info about the macros and how to set them up.
 
 ## Creating Characters & Preparing the Prototype Token
 
