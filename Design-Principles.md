@@ -6,7 +6,7 @@ In my own games, I use a rather [skeuomorph [↗︎]](https://en.wikipedia.org/w
 
 ![](https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/tabletop.png)
 
-There I have a virtual table top, with a battle map similar to the one I use physically where I draw the scene with the drawing tools.
+There I have a virtual tabletop, with a battle map similar to the one I use physically where I draw the scene with the drawing tools.
 
 Above that, I have a page for player areas, where I place tokens for XP, temporary equipment, ammo, cyphers, and whatever else might be useful. For that reason, I have a special actor type implemented, the [Marker](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Marker-Sheet). With that, you can create tokens the players can move around (if they have set up the proper permission).
 
