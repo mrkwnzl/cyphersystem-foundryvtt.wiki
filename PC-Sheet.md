@@ -2,7 +2,7 @@ The PC sheet consists of the basic information in the sheet header and tabs for 
 
 Below, you find info about the [Unmasked mode](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#general-settings) and [creating macros from list items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#tabs-item-macros-descriptions-and-the-archive).
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_sheet.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_sheet.png" width=500px>
 
 ## Basic Info
 
@@ -15,7 +15,7 @@ You can also activate an **additional sentence field** (**3**). This can be used
 
 When the setting for **roll buttons** on the character sheet is enabled, various roll buttons appear on the sheet (**4**). If you alt-click the button, the [All-in-One dialog](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#all-in-one-roll) opens up. With the system setting “Use All-in-One Dialog as Default,” the All-in-One dialog is used instead, where the relevant fields are populated automatically.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_header_options.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_header_options.png" width=500px>
 
 ## Tabs, Item Macros, Descriptions, and the Archive
 
@@ -25,21 +25,21 @@ All list items can have a **description**, which can be shown in the list by cli
 
 List items can be **archived**, which will send the item to the bottom of the list and grey it out. If you want to delete an item permanently, hold alt while archiving or unarchiving the item. Archiving can be used to show which items the PC does not have current access to. Equipment, weapons, and armor might be temporarily left in the quarters. When playing The Strange, different Recursions give access to different abilities, which can temporarily be archived to signify that an ability is not available in the current Recursion. You can hide archived items in the settings tab. With the macros for Recursions and the integrated tagging system, you can quickly archive and unarchive certain items. See the [Translate to @Recursion](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Utility-Macros#translate-to-recursion) and [(Un)archive Items with #Tag](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Utility-Macros#unarchive-items-with-tag) macros for details.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/archived_items.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/archived_items.png" width=500px>
 
 ## Skills Tab
 
 In the Skills tab, all the PC’s skills are listed. This list is sorted alphabetically by default, but you can set it to sort by skill rating first, and alphabetically second.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_skill_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_skill_tab.png" width=500px>
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_skill_tab_sorted.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_skill_tab_sorted.png" width=500px>
 
 ## Combat Tab
 
 In the Combat tab, all the combat relevant information is listed. By default, these are Damage Track & Recovery Rolls, Attacks, and Armor sections.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_combat_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_combat_tab.png" width=500px>
 
 In the **Damage Track**, you can set the PC to being *hale*, *impaired*, *debilitated*, and, for completeness’ sake, *dead*. If the PC is **impaired** or **debilitated**, the Effort penalty is taken into account in the [All-in-One macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#all-in-one-roll) and roll buttons. This can be disabled by unchecking the check button, if you have an ability that lets you ignore the effects of being impaired or debilitated.
 
@@ -55,27 +55,27 @@ When you deactivate **Armor**, its values are not included in the totals. The ar
 
 In the settings, you can add two more sections to the Combat tab. In the **Lasting Damage** section, you can enter lasting damage effects (most prominently used by Vurt; see Cypher System Rulebook Revised, p. 436). Damage from lasting damage is taken into account when resetting pool values. In the **Ammo** section, you can tally all our ammo.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_combat_tab_options.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_combat_tab_options.png" width=500px>
 
 ## Abilities Tab
 
 In the Abilities tab, all the PC’s abilities are listed.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_abilities_tab_show_description.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_abilities_tab_show_description.png" width=500px>
 
 ## Equipment Tab
 
 In this tab, all your equipment, gear, and other possessions are listed. In the settings, you can add sections for **currency**, **cyphers**, **artifacts**, **oddities**, and **crafting material**.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_equipment_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_equipment_tab.png" width=500px>
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_equipment_tab_cyphers_artifacts.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_equipment_tab_cyphers_artifacts.png" width=500px>
 
 ## Notes and Description Tabs
 
 In the Notes and Description tabs, you find a text fields for any notes you might want to add to the PC. Notes are private, meaning that only players with ownership and observer permission can see them. Descriptions are public and can be seen by players with limited permission.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_notes_tab.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_notes_tab.png" width=500px>
 
 ## Settings Tab
 
