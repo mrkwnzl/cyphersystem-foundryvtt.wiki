@@ -41,13 +41,13 @@ In the Combat tab, all the combat relevant information is listed. By default, th
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_combat_tab.png" width=500px>
 
-In the **Damage Track**, you can set the PC to being *hale*, *impaired*, *debilitated, and, for completeness’ sake, *dead*. If the PC is **impaired**, the Speed Effort penalty is taken into accounts in the [All-in-One macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#all-in-one-roll) and roll buttons. 
+In the **Damage Track**, you can set the PC to being *hale*, *impaired*, *debilitated*, and, for completeness’ sake, *dead*. If the PC is **impaired** or **debilitated** (side note: usually, you can’t take any actions when debilitated, but there are instances where you can roll nonetheless, e.g. when defending, and arguably, you might use Effort in those instances as well, which is why the debilitated status imposes the same penalty as the impaired status), the Effort penalty is taken into account in the [All-in-One macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#all-in-one-roll) and roll buttons. This can be disabled by unchecking the check button, if you have an ability that lets you ignore the effects of being impaired or debilitated.
 
-The **Recovery Roll formula** is used in the [Recovery Roll macro](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#quick-roll). In the settings, you can activate **up to four additional 1 Action recoveries**. 
+The **Recovery Roll formula** is used in the [Recovery Roll macro](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#quick-roll) and roll button. In the settings, you can activate **up to four additional 1 Action recoveries**. 
 
 When you deactivate **Armor**, its values are not included in the totals. The armor total values for Speed Effort cost are used in the [All-in-One macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#all-in-one-roll), roll buttons, and [Spend Effort macro](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Utility-Macros#spend-effort).
 
-In the settings, you can add two more sections to the Combat tab. In the **Lasting Damage** section, you can enter lasting damage effects (most prominently used by Vurt; see Cypher System Rulebook Revised, p. 436). In the **Ammo** section, you can tally all our ammo.
+In the settings, you can add two more sections to the Combat tab. In the **Lasting Damage** section, you can enter lasting damage effects (most prominently used by Vurt; see Cypher System Rulebook Revised, p. 436). Damage from lasting damage is taken into account when resetting pool values. In the **Ammo** section, you can tally all our ammo.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/pc_combat_tab_options.png" width=500px>
 
