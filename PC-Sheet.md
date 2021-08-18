@@ -45,7 +45,7 @@ In the **Damage Track**, you can set the PC to being *hale*, *impaired*, *debili
 
 ***
 
-**Side Note:** Usually, you can’t take any actions while being debilitated, but there are instances where you can roll nonetheless, e.g. when defending, and arguably, you might use Effort in those instances as well, which is why the debilitated status imposes the same penalty as the impaired status. The application of the rules for how you use them at your games is up to you.
+**Note:** Usually, you can’t take any actions while being debilitated, but there are instances where you can roll nonetheless, e.g. when defending, and arguably, you might use Effort in those instances as well, which is why the debilitated status imposes the same penalty as the impaired status. The application of the rules for how you use them at your games is up to you.
 
 ***
 
