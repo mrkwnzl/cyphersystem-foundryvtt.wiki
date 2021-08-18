@@ -20,6 +20,6 @@ This is a macro that opens up the All-in-One roll dialog, where you can modify a
 
 There are three defense rolls prepared for each stat. These are based on the All-in-One roll macro and serve as an example of a modified macro with different defaults.
 
-### Recovery Roll
+## Recovery Roll
 
 This is a quick recovery roll, using the roll formula defined on the character sheet. Note that this only rolls the die, you have to add the pool points to the pools yourself.
