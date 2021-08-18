@@ -14,7 +14,7 @@ You can find an explanation of how to drag & drop items between actors [here](ht
 
 You can create your own macros and roll buttons on the character sheet by creating clickable HTML links that appear in the description of list items.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/roll_buttons_in_description.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/roll_buttons_in_description.png" width=500px>
 
 ### Creating Roll Buttons in the Description
 
@@ -25,7 +25,7 @@ You can create your own macros and roll buttons on the character sheet by creati
 
 This is what the HTML-Editor looks like:
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/HTML_editor_roll_buttons.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/HTML_editor_roll_buttons.png" width=500px>
 
 ### Creating Macros in the Description
 
