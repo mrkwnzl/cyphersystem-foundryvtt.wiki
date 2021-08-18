@@ -19,7 +19,7 @@ When the setting for roll buttons on the character sheet is enabled, various rol
 
 ## Tabs, Item Macros, Descriptions, and the Archive
 
-Below the basic info is the tab area, with various tabs for further info. See below for specific explanations. Mostly, the content of the tabs are lists for skills, attacks, abilities, and equipment. You can drag & drop all list items onto the Macro Bar (skills, attacks, abilities, equipment) to create Quick Roll macros. With the system setting “Item Macros Use All-in-One Dialog,” the All-in-One dialog is used instead, where the relevant fields are populated automatically. See [Item Macros]() for more information.
+Below the basic info is the tab area, with various tabs for further info. See below for specific explanations. Mostly, the content of the tabs are lists for skills, attacks, abilities, and equipment. You can drag & drop all list items onto the Macro Bar (skills, attacks, abilities, equipment) to create Quick Roll macros. With the system setting “Item Macros Use All-in-One Dialog,” the All-in-One dialog is used instead, where the relevant fields are populated automatically. See [Item Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros) for more information.
 
 All list items can have a description, which can be shown in the list by clicking on the item name. When you alt-click the name of an item, the description will be sent to the chat instead.
 
