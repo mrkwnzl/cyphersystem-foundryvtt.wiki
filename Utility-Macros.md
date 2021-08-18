@@ -1,13 +1,13 @@
 Utility macros are macros with which you can interact with the values of actors or the world.
 
-- **Archive/Unarchive Items with [Tag]:**
+## Archive/Unarchive Items with [Tag]
 
-- **Count Quantity:** 
+## Count Quantity
 
-- **Propose an Intrusion:**
+## Propose an Intrusion
 
-- **Quick Change Values:**
+## Quick Change Values
 
-- **Spend Effort:**
+## Spend Effort
 
-- **Translate to [Recursion]:** 
+## Translate to [Recursion]
