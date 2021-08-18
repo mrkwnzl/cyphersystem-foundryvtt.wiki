@@ -20,7 +20,7 @@ The wiki is slowly, and sometimes even steadily, build. Most of the basic struct
 
 ## Change Log
 
-You can find the change log of the latest release on the [GitHub release page](https://github.com/mrkwnzl/cyphersystem-foundryvtt/releases).
+You can find the change log of the latest release on the [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/blob/main/CHANGELOG.md).
 
 ## Support, Community, and Contributing
 
