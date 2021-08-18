@@ -1,6 +1,6 @@
 There are three system settings in the Cypher System. You can reach them via Game Settings > Configure Settings > System Settings.
 
-<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/main/screenshots/system_settings.png" width=500px>
+<img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/system_settings.png" width=500px>
 
 ## Roll Macros Use Effective Difficulty
 
