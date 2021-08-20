@@ -43,11 +43,7 @@ In the Combat tab, all the combat relevant information is listed. By default, th
 
 In the **Damage Track**, you can set the PC to being *hale*, *impaired*, *debilitated*, and, for completeness’ sake, *dead*. If the PC is **impaired** or **debilitated**, the Effort penalty is taken into account in the [All-in-One macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#all-in-one-roll) and roll buttons. This can be disabled by unchecking the check button, if you have an ability that lets you ignore the effects of being impaired or debilitated.
 
-***
-
-**Note:** Usually, you can’t take any actions while being debilitated, but there are instances where you can roll nonetheless, e.g. when defending, and arguably, you might use Effort in those instances as well, which is why the debilitated status imposes the same penalty as the impaired status. The application of the rules for how you use them at your games is up to you.
-
-***
+> **Note:** Usually, you can’t take any actions while being debilitated, but there are instances where you can roll nonetheless, e.g. when defending, and arguably, you might use Effort in those instances as well, which is why the debilitated status imposes the same penalty as the impaired status. The application of the rules for how you use them at your games is up to you.
 
 The **Recovery Roll formula** is used in the [Recovery Roll macro](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros#quick-roll) and roll button. In the settings, you can activate **up to four additional 1 Action recoveries**. 
 
