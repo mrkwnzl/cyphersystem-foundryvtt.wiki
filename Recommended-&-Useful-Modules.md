@@ -1,3 +1,13 @@
+## Add-on Modules for the System
+
+These are modules specifically developed for the Cypher system.
+
+### Nice(TSY) Cypher System Add-ons
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/nice-cypher-add-ons) | [GitHub-Page [↗︎]](https://github.com/NiceTSY/nice-cypher-add-ons)
+
+This adds small quality of life add-ons, such as automatically defining cyphers and artifacts as unidentified, a GM Intrusion button to tokens, or a trade button for equipment.
+
 ## Recommended Modules
 
 I recommend to use these modules with the Cypher System. While not strictly necessary, they deliver Cypher-specific functionality.
@@ -20,12 +30,11 @@ Drag Ruler shows a ruler when you drag tokens around the map. This is pre-config
 | :---:     | :---:      | :---:  | :---:  | :---:     | :---:  |
 | **Color** | blue       | green  | yellow | red       | black  |
 
-
 ### Rounded Distance for Measured Templates
 
-[Foundry-Page [↗︎]]() | [GitHub-Page [↗︎]]()
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/rounded-distance-for-measured-templates) | [GitHub-Page [↗︎]](https://github.com/cdverrett94/rounded-distance-for-measured-templates)
 
-This module lets you define certain steps for the Measurement Templates. This can be used to define immediate, short, and long distances. Use these settings:
+This module lets you define certain steps for the Measurement Templates. This can be used to define immediate, short, and long distances. Use these settings (or corresponding ones when using feet instead of meters):
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/rounded_distances.png" width=500px>
 
