@@ -48,6 +48,12 @@ These modules are nice to have. In my opinion, they improve the gaming experienc
 
 This module adds 3D dice to Foundry VTT.
 
+### Export Sheet to PDF
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/pdf-sheet) | [GitHub-Page [↗︎]](https://github.com/arcanistzed/pdf-sheet)
+
+This module allows you to export your characters to the official character sheet. Use the form-fillable sheet found inn the [official store](https://www.montecookgames.com/store/product/cypher-system-character-and-campaign-sheets/). Please note that you need to enable the Cypher system in the module settings before you can export your sheets.
+
 ### Game-icons.net
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/game-icons-net/) | [GitHub-Page [↗︎]](https://github.com/datdamnzotz/icons/blob/master/README-FoundryVTT.md)
