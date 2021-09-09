@@ -2,6 +2,12 @@
 
 These are modules specifically developed for the Cypher system.
 
+### Cypher System Custom Sheets
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphersheets) | [GitHub-Page [↗︎]](https://github.com/gonzaPaEst/cyphersheets)
+
+This adds custom PC sheets with atmospheric sheet backgrounds to the Cypher System.
+
 ### Nice(TSY) Cypher System Add-ons
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/nice-cypher-add-ons) | [GitHub-Page [↗︎]](https://github.com/NiceTSY/nice-cypher-add-ons)
