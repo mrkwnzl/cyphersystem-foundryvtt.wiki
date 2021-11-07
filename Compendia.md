@@ -18,7 +18,7 @@ In this compendium, some pre-made markers are prepared so that you can use them 
 
 - **XP:** The XP marker is used as, well a marker for XP. See the screenshot in [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) for how that looks. (Note that in the screenshot, I’m using a different token image for the XP.)
 
-### Cypher System Scenes
+## Cypher System Scenes
 
 This compendium contains the scene seen in the screenshot [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) in a light and a darker version.
 
