@@ -29,7 +29,7 @@ List items can be **archived**, which will send the item to the bottom of the li
 
 ## Skills Tab
 
-In the Skills tab, all the PC’s skills are listed. This list is sorted alphabetically by default, but you can set it to sort by skill rating first, and alphabetically second.
+In the Skills tab, all the PC’s skills are listed. This list is sorted alphabetically by default, but you can set it to sort by skill rating first, and alphabetically second. You can also define up to four skill categories in the actor’s settings tab.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_skill_tab.png" width=500px>
 
@@ -55,7 +55,7 @@ In the settings, you can add two more sections to the Combat tab. In the **Lasti
 
 ## Abilities Tab
 
-In the Abilities tab, all the PC’s abilities are listed.
+In the Abilities tab, all the PC’s abilities are listed. You can define up to four different ability categories in the actor’s settings tab, plus a spell category, which enables a special roll button to pay the cost of a recovery roll for spells.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_abilities_tab_show_description.png" width=500px>
 
@@ -85,6 +85,7 @@ In the Notes and Description tabs, you find a text fields for any notes you migh
 
 ### Skills Tab
 
+* **Skill Categories:** Define up to four different categories with which you can categorize your skills into different groups. Examples: Might, Speed, and Intellect skills. Social, combat, physical, and knowledge skills.
 * **Sort Skills by Rating:** This sorts the skills by rating first (from Specialized to Inability) and alphabetically second.
 * **Power Shifts:** This adds a list of Power Shifts to the Skill Tab. You can rename those, for example to “Divine Shifts” (Gods of the Fall) or “Blood Shifts” (Stay Alive!).
 
@@ -93,6 +94,12 @@ In the Notes and Description tabs, you find a text fields for any notes you migh
 * **Additional Recovery Rolls:** This adds additional checkboxes to the 1 Action recovery rolls. If you play in Unmasked Mode, those get only added to your Mask Form, as they most likely come from Power Shifts.
 * **Lasting/Permanent Damage:** This adds a list for lastinf and permanent damage to your Combat Tab. Use this when you use the optional rule for lasting damage (Cypher System, 436; Numenera Discovery, 344) or when playing Vurt.
 * **Amoo List:** This adds an ammo list to the Combat tab.
+
+### Abilities Tab
+
+* **Ability Categories:** Define up to four different categories with which you can categorize your abilities into different groups. Examples: Focus, type, and descriptor abilities. Actions and enablers.
+
+    There’s a special fifth category, which is reserved for abilities that use the spellcasting optional rule. Abilities categorized as spells have added a special roll button, with which you can pay the recovery roll cost associated with spells.
 
 ### Equipment Tab
 
