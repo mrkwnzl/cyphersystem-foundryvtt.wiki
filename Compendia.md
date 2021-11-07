@@ -1,1 +1,21 @@
-**To do**
+The Cypher system comes with a number of compendia, where markers, macros, scenes, and settings can be found.
+
+## Cypher System Markers
+
+In this compendium, some pre-made markers are prepared so that you can use them quickly in your game. This includes:
+
+- **Cypher (Book, p. 00):** This marker is meant as a quick way to have cyphers in the player areas of the scene that comes with the system. By default, all players should have ownership of this actor, so that each token of that actor can quickly be used by everyone. See the screenshot in [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) for how that looks.
+
+   In my games, I just copy & paste the name and the source (including the page reference) into the name of the Cypher. We have the books with [PDFoundry](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-&-Useful-Modules#pdfoundry) loaded, so all players have quick access to the rules in the PDF.
+
+- **Negative Effect, Positive Effect, Special Effect, Timer:** These markers are meant to be used as [effect/time trackers](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors#marker-as-counters-and-effect-trackers).
+
+- **NPCs:** This marker is intended as a stand-in actor for all NPCs for the combat tracker. If you give this actor the level of the highest NPC in a combat, all PCs can roll initiative and you see when the NPCs act.
+
+- **Position Marker:** The position marker is used on maps to signify the current position of the PCs.
+
+- **Trade:** The trade actor is meant as a way for the PCs to exchange their items. Give all players ownership of this actor so that they can drag & drop item unto the character sheet and other players can take what they need. This also works great as a shared inventory.
+
+- **XP:** The XP marker is used as, well a marker for XP. See the screenshot in [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) for how that looks. (Note that in the screenshot, I’m using a different token image for the XP.)
+
+## Cypher System Roll Macros
