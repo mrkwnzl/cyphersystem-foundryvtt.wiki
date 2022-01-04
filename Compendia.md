@@ -1,5 +1,9 @@
 The Cypher system comes with a number of compendia, where markers, macros, scenes, and settings can be found.
 
+## Cypher System Basic Skills
+
+In this compendium, you can find pre-configured skills for [initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative) and defense rolls. They just come with a custom icon each and the appropriate pool pre-selected. The initiative skill is also setup as such.
+
 ## Cypher System Markers
 
 In this compendium, some pre-made markers are prepared so that you can use them quickly in your game. This includes:
