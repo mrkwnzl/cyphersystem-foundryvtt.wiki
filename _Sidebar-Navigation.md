@@ -9,7 +9,6 @@
 
 ## [Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors)
 * [Actor Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets)
-* [Other Actor Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Other-Actor-Sheets)
 * [Roll Buttons](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Buttons)
 * [Initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative)
 
