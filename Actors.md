@@ -8,7 +8,7 @@ The PC actor type is meant for player characters. Double-clicking the actor in t
 
 ## NPC
 
-The NPC actor type is for all NPCs and creatures. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [NPC sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/NPC-Sheet). NPCs come with a highly reduced data set. Only the level, the current and maximum Health values, Damage, and Armor are stored as numerical values in the data of the actor. All the other stats are stored as text in the Notes. NPCs can hold equipment items for loot.
+The NPC actor type is for all NPCs and creatures. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [NPC sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets). NPCs come with a highly reduced data set. Only the level, the current and maximum Health values, Damage, and Armor are stored as numerical values in the data of the actor. All the other stats are stored as text in the Notes. NPCs can hold equipment items for loot.
 
 NPC tokens are not linked to the actor data. The health bar and the level are automatically assigned to the resource bars of the tokens, but by default only visible to the GM.
 
