@@ -10,6 +10,8 @@
 ## [Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors)
 * [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
 * [Other Actor Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Other-Actor-Sheets)
+* [Roll Buttons](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Buttons)
+* [Initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative)
 
 ## [Items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Items)
 * [Item Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Sheets)
@@ -20,4 +22,4 @@
 * [Utility Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Utility-Macros)
 * [Secret Setting Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Secret-Setting-Macros)
 * [Item Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros)
-* [Roll Buttons](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Buttons)
+* [Extending Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Extending-Macros)
