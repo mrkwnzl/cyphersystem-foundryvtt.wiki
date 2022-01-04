@@ -23,6 +23,10 @@ The three main stats have roll buttons that make a stat roll for that stats. The
 
 Skills and attacks have roll buttons whose defaults can be changed in the respective item settings.
 
+## Initiative rolls
+
+When you set skills to use their roll results as the initiative value, the skill roll button becomes an initiative roll button. In addition to the roll, this button then adds the tokens of the respective actor to the combat tracker and updates their initiative value. Refer to the [initiative section](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative) for details.
+
 ## Recovery rolls
 
 The recovery roll, located in the health section of the combat tab, does not make a stat roll as all the others, but instead makes a recovery roll as defined in the same section. Note that this does not automatically check the recoveries, as there is a common house rule that allows for the expense of recoveries out of order.
