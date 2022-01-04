@@ -8,7 +8,7 @@
 * [Contribution Guidelines](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Contribution-Guidelines)
 
 ## [Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actors)
-* [PC Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet)
+* [Actor Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets)
 * [Other Actor Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Other-Actor-Sheets)
 * [Roll Buttons](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Buttons)
 * [Initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative)
