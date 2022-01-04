@@ -14,7 +14,7 @@ NPC tokens are not linked to the actor data. The health bar and the level are au
 
 ### NPCs, Combat, and Initiative
 
-If you add an NPC to the Combat Tracker, its initiative value (level × 3) is automatically added. Note that 0.5 will be subtracted from the result, because on a tie, PCs go first. This will only show up when manually changing the value, the result in the Combat Tracker will round up to the actual value. Since NPCs all act on the same initiative, an NPC stand-in token can be found in the [Actors Compendium](). Refer to the [initiative section](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative) for more details.
+If you add an NPC to the Combat Tracker, its initiative value (level × 3) is automatically added. Note that 0.5 will be subtracted from the result, because on a tie, PCs go first. This will only show up when manually changing the value, the result in the Combat Tracker will round up to the actual value. Since NPCs all act on the same initiative, an NPC stand-in token can be found in the [Markers Compendium](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia#cypher-system-markers). Refer to the [initiative section](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative) for more details.
 
 ## Companion (Predation)
 
