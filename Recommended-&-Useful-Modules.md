@@ -2,6 +2,17 @@
 
 These are modules specifically developed for the Cypher system.
 
+### Cypher System Compendium
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphersystem-compendium) | [GitHub-Page [↗︎]](https://github.com/mrkwnzl/cyphersystem-compendium)
+
+The Cypher System Compendium expands the Cypher system with compendia full of useful resources. In detail, this includes:
+
+- Items: Ammo, armor, equipment, and weapons for fantasy and modern games. This equipment has been converted for Cyhpher from the System Reference Document 5.1 and the Modern System Reference Document.
+
+- Actors: Meeples, Generic NPC tokens, in five colors for levels 1 through 10 with the corresponding default values, which you can use if you quickly need more NPCs on your map.
+
+
 ### Cypher System Custom Sheets
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphersheets) | [GitHub-Page [↗︎]](https://github.com/gonzaPaEst/cyphersheets)
