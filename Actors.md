@@ -4,7 +4,7 @@ In the Cypher System game system, there are five different types of actors. Belo
 
 ## PC
 
-The PC actor type is meant for player characters. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [PC sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet). The token data is automatically linked to the actor.
+The PC actor type is meant for player characters. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [PC sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets). The token data is automatically linked to the actor.
 
 ## NPC
 
@@ -18,22 +18,22 @@ If you add an NPC to the Combat Tracker, its initiative value (level × 3) is au
 
 ## Companion (Predation)
 
-The Companion actor type is for Companions from Predation. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Companion sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Companion-Sheet). The token data is linked to the actor data by default. As with NPCs, health and level are assigned to the resource bars of the token. Companions can hold equipment items.
+The Companion actor type is for Companions from Predation. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Companion sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets). The token data is linked to the actor data by default. As with NPCs, health and level are assigned to the resource bars of the token. Companions can hold equipment items.
 
 The player of the Companion should have ownership of the actor. Depending on how you play, the owner of the companion (in-game) should have observer permission. This way, the player of the companion can fully play them, while the owner can still open the character sheet. Use limited permission for the companion if you use token vision and don’t want the owner to see what the companion sees.
 
 ## Community (Numenera Destiny)
 
-The Community actor type is for Communities that use the community rules from Numenera Destiny. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Community sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Community-Sheet). The token data is linked to the actor data by default.
+The Community actor type is for Communities that use the community rules from Numenera Destiny. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Community sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets). The token data is linked to the actor data by default.
 
 I have made good experiences to just give all players ownership permission to communities, but you might want to limit that to limited or observer permission. Note that then the players can’t edit the community sheet.
 
 ## Marker
 
-The Marker actor type is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene. I use them for XP, to count ammo, and cyphers. You can see a screenshot of that in use in the [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) section. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Marker sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Marker-Sheet) Marker have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker [↗︎]](https://foundryvtt.com/article/combat/) (see blow).
+The Marker actor type is special, as it’s not meant to represent anything from the game, but it’s meant as a marker on the scene. I use them for XP, to count ammo, and cyphers. You can see a screenshot of that in use in the [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) section. Double-clicking the actor in the Actors tab in the sidebar or the actor’s token on a scene opens up the [Marker sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets) Marker have a level and a quantity. The quantity can be used to have a counter in the [Combat Tracker [↗︎]](https://foundryvtt.com/article/combat/) (see blow).
 
 ### Marker as Counters and Effect Trackers
 
-By default, Marker that have been added to the Combat Tracker decrease their quantity by one when they receive initiative. This can be deactivated and set to increase the quantity on initiative in the [Marker Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Marker-Sheet). In the Combat Tracker Settings, you can set the tracked resource to “quantity.value” to have the quantity displayed directly in the combatants list.
+By default, Marker that have been added to the Combat Tracker decrease their quantity by one when they receive initiative. This can be deactivated and set to increase the quantity on initiative in the [Marker Sheet](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets). In the Combat Tracker Settings, you can set the tracked resource to “quantity.value” to have the quantity displayed directly in the combatants list.
 
 This can be used to either have a timer, for example to see when an effect ends or when an event takes place (“the bomb explodes in 5 rounds”), or to count rounds after an event.
