@@ -78,7 +78,6 @@ In the Notes and Description tabs, you find a text fields for any notes you migh
 ### General Settings
 
 * **Game Mode:** Here you can choose between the default Cypher System and Unmasked. If you choose Unmasked, The Mask and Teen Sheet gets activated. Your character defaults to the mask form, but you’ll find a switch next to your character name where you can switch to the teen form. Your pools, skills, combat tab, and abilities get replaced with the ones from the teen. You still only have shared recovery rolls, though, as per the rules.
-* **Bonus to Initiative Rolls:** Here you can add a bonus or malus to the initiative roll in the combat tracker. This is to support the optional rule in Cypher to act in order of the initiative roll result. Add -3/3/6 for inability/trained/specialized in initiative rolls.
 * **Additional Sentence Field:** This add another text field next to your focus. Use this for your domain in Gods of the Fall, your race in Shotguns & Sorcery, or the flavor of your type. You can rename this field.
 * **Additional Pool:** This adds a fourth pool to your stat pools. This one doesn’t have an Edge, though. Use this for Luck, Determination, or the Datasphere. You can rename this pool. If you are playing in Unmasked mode, there are separate settings for the teen and mask sheets.
 * **Hide Archive:** List items (skills, attacks, armor, abilities, equipment, etc.) can be archived. In that case, the item is moved to the end of the list and greyed out. With this setting, archived items are hidden instead.
@@ -91,9 +90,10 @@ In the Notes and Description tabs, you find a text fields for any notes you migh
 
 ### Combat Tab
 
-* **Additional Recovery Rolls:** This adds additional checkboxes to the 1 Action recovery rolls. If you play in Unmasked Mode, those get only added to your Mask Form, as they most likely come from Power Shifts.
-* **Lasting/Permanent Damage:** This adds a list for lastinf and permanent damage to your Combat Tab. Use this when you use the optional rule for lasting damage (Cypher System, 436; Numenera Discovery, 344) or when playing Vurt.
-* **Amoo List:** This adds an ammo list to the Combat tab.
+* **Number of One-Action Recovery Rolls:** This determines the number of 1 Action recovery rolls. A number between 1 and 7 can be chosen. If you play in Unmasked Mode, those only apply to your Mask Form, as they most likely come from Power Shifts or other abilities.
+* **Number of Ten-Minutes Recovery Rolls:** This determines the number of 10 Minutes recovery rolls. A number between 0 and 2 can be chosen. If you play in Unmasked Mode, those only apply to your Mask Form, as they most likely come from Power Shifts or other abilities.
+* **Lasting/Permanent Damage:** This adds a list for lasting and permanent damage to your Combat Tab. Use this when you use the optional rule for lasting damage (Cypher System, 436; Numenera Discovery, 344) or when playing Vurt.
+* **Ammo List:** This adds an ammo list to the Combat tab.
 
 ### Abilities Tab
 
