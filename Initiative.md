@@ -12,7 +12,7 @@ Optionally, each NPC can have their own initiative value and act depending on th
 
 When NPCs, Communities, and Vehicles are added to the combat tracker, their initiative value is determined automatically, so no roll is needed for that. Their initiative value is `(level × 3) + initiative bonus - 0.5`. The initiative bonus can be set in the settings tab on the character sheet. The subtraction of 0.5 is the tie breaker since PCs act first when they have the same initiative value. 0.5 is not subtracted from Communities which are owned by players.
 
-Companions and Markers don’t have their initiative value added automatically. Companions act on the initiative of their owners.
+Companions and Markers don’t have their initiative value added automatically. Companions act on the initiative of their owners, but that is not programmatically coded into the system.
 
 When adding PCs to the combat tracker, their initiative value is also not set. You can use the roll button in the combat tracker to make a simple d20 roll to determine the initiative value, and in many circumstances, that will suffice. But PCs also can define one or more skills are their initiative skill. This is done in the settings tab of the skill sheet in question. The player can then use that skill to do three things:
 
