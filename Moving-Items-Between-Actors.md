@@ -12,4 +12,4 @@ Players can only drag & drop items between actors they own. That means that play
 
 There are two reasons why you can’t directly drag & drop items between actors owned by different players. The first is so that not all players need ownership permission for the other characters. The second and more important reason is autonomy over your own character sheet. I don’t like the idea that someone can just drag and drop items to or from my character sheet. A trading actor is a simpler solution than a series of pop-up dialogs in which you need to confirm the trade for all parties, I believe.
 
-[Nice(TSY) Cypher System Add-ons [↗︎]](https://foundryvtt.com/packages/nice-cypher-add-ons) adds a trade button to character sheets, whith which you can trade directly between characters.
+[Nice(TSY) Cypher System Add-ons [↗︎]](https://foundryvtt.com/packages/nice-cypher-add-ons) adds a trade button to character sheets, with which you can trade directly between characters.
