@@ -12,7 +12,7 @@ You can customize the system in the [system settings](https://github.com/mrkwnzl
 
 ## Preparing Dice Macros
 
-The system comes with various macros to make your game a little easier. Refer to the [macro section](With the system setting “Use All-in-One Dialog as Default,” the All-in-One dialog is used instead, where the relevant fields are populated automatically.) for more info about the macros and how to set them up.
+The system comes with various macros to make your game a little easier. Refer to the [macro section](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros) for more info about the macros and how to set them up.
 
 ## Creating Characters & Preparing the Prototype Token
 
