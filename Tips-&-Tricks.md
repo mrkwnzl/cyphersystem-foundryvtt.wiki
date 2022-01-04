@@ -8,7 +8,7 @@ You can find an explanation of how to drag & drop items between actors [here](ht
 
 ## Copy & Pasting from a PDF
 
-[to do]
+When copy & pasting text from the PDF, Foundry pastes the styling and line breaks as well. Most of the time, this is undesired. In my games, I paste text from the PDFs in the editors HTML mode for that reason. When you are editing an item, press the `<>` button to open up the HTML mode. That is purely text-based, so all stylings and line breaks are ignored. Only thing to do after closing the HTML mode then is to manually add the paragraphs, if there are any.
 
 ## Macros and Roll Buttons on Character Sheets (in the Description of Items)
 
