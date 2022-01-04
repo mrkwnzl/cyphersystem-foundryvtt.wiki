@@ -1,6 +1,6 @@
 ## Archiving List Items
 
-You can find an explanation about archiving list items [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/PC-Sheet#tabs-item-macros-descriptions-and-the-archive).
+You can find an explanation about archiving list items [here](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets#tabs-item-macros-descriptions-and-the-archive).
 
 ## Dragging & Dropping Items Between Actors
 
