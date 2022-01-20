@@ -11,6 +11,7 @@
 * [Actor Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets)
 * [Roll Buttons](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Buttons)
 * [Initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative)
+* [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions)
 
 ## [Items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Items)
 * [Item Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Sheets)
