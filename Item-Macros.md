@@ -1,3 +1,5 @@
+## General Information
+
 Item macros are created by dragging items from a character sheet onto the hotbar. The resulting macros are roll macros for these items, and as such can only be used by the actor the item belongs to. By default, these are quick roll macros, skipping the All-in-One roll dialog, unless this has been changed in the system settings.
 
 > **Note:** This has changed in v1.21.0. See [Item Macros Before v1.21.0](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros-Before-v1.21.0) for more information if you are using an earlier version or if you have item macros from earlier versions.
@@ -8,7 +10,11 @@ Item macros work the same as the All-in-One roll macro or the optional roll butt
 
 - Ammo, (teen) armor, artifacts, cyphers, equipment, (teen) lasting damage, materials, and oddities use the values specified in the macros. If there are no values specified in the macros (which is the default when an item macro is created), the system defaults are used.
 
-The system defaults are this:
+## Item Macros for Tags & Recursions
+
+Item macros for tags and recursions don’t aren’t used for rolling dice. Instead, they unarchive/archive tagged items. Refer to [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions) for an im-depth explanation.
+
+## System Defaults
 
 | Key                        | Value      |
 | -------------------------- | ---------- |
