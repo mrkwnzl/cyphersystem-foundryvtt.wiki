@@ -1,5 +1,3 @@
-## General Information
-
 Item macros are created by dragging items from a character sheet onto the hotbar. The resulting macros are roll macros for these items, and as such can only be used by the actor the item belongs to. By default, these are quick roll macros, skipping the All-in-One roll dialog, unless this has been changed in the system settings.
 
 > **Note:** This has changed in v1.21.0. See [Item Macros Before v1.21.0](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Macros-Before-v1.21.0) for more information if you are using an earlier version or if you have item macros from earlier versions.
