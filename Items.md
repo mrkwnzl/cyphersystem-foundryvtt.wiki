@@ -36,7 +36,7 @@ Please note that attacks aren’t meant to represent equipment. For example, Gri
 
 ## Crafting Material
 
-Crafting material is used for iotum & parts in Numenera (and other games that might use that). You can specify the number of units and the level of the material on the item sheet.
+Crafting material is used for iotum & parts in Numenera (and other games that might use something similar). You can specify the number of units and the level of the material on the item sheet.
 
 ## Cyphers
 
