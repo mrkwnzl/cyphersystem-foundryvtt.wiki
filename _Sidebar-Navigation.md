@@ -3,7 +3,7 @@
 * [Getting Started](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Getting-Started)
 * [System Settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings)
 * [Compendia](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Compendia)
-* [Tips & Tricks](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips,-Tricks,-and-FAQs)
+* [Tips, Tricks, and FAQs](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tips,-Tricks,-and-FAQs)
 * [Recommended & Useful Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-&-Useful-Modules)
 * [Contribution Guidelines](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Contribution-Guidelines)
 
