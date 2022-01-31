@@ -8,7 +8,7 @@ In my own games, I use a rather [skeuomorph [↗︎]](https://en.wikipedia.org/w
 
 Here’s a screenshot of my setup:
 
-![](https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/tabletop.png)
+![](https://raw.githubusercontent.com/mrkwnzl/cs-fvtt-media/main/screenshots/tabletop.png)
 
 There I have a virtual tabletop, with a battle map similar to the one I use physically where I draw the scene with the drawing tools.
 
