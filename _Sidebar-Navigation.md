@@ -14,7 +14,6 @@
 * [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions)
 
 ## [Items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Items)
-* [Item Sheets](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Sheets)
 * [Moving Items Between Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Moving-Items-Between-Actors)
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
