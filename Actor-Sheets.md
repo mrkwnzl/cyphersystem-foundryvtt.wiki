@@ -1,6 +1,6 @@
 The actor sheets consist of the basic information in the sheet header and tabs for Skills, Combat, Abilities, Equipment, Notes, and Settings. All list items can be clicked to reveal the description of the item. This page references the PC sheet, but its principles apply to all actor sheets.
 
-Below, you find info about the [Unmasked mode](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets#general-settings) and [creating macros from list items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets#tabs-item-macros-descriptions-and-the-archive).
+Below, you find info about the [Unmasked and The Strange game modes](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets#general-settings) and [creating macros from list items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets#tabs-item-macros-descriptions-and-the-archive).
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_sheet.png" width=500px>
 
@@ -73,13 +73,22 @@ In the Notes and Description tabs, you find a text fields for any notes you migh
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cyphersystem-foundryvtt/develop/screenshots/pc_notes_tab.png" width=500px>
 
+## Tags and Recursion Tab
+
+Depending on the game mode and actor settings, there’s a tab for tags or recursions. Refer to [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions) for an explanation for tags and recursions.
+
 ## Settings Tab
 
 ### General Settings
 
-* **Game Mode:** Here you can choose between the default Cypher System and Unmasked. If you choose Unmasked, The Mask and Teen Sheet gets activated. Your character defaults to the mask form, but you’ll find a switch next to your character name where you can switch to the teen form. Your pools, skills, combat tab, and abilities get replaced with the ones from the teen. You still only have shared recovery rolls, though, as per the rules.
+* **Game Mode:** Here you can choose between the default Cypher System, Unmasked and The Strange. 
+
+    If you choose **Unmasked**, The Mask and Teen Sheets get activated. Your character defaults to the mask form, but you’ll find a switch next to your character name where you can switch to the teen form. Your pools, skills, combat tab, and abilities get replaced with the ones from the teen. You still only have shared recovery rolls, though, as per the rules.
+
+    If you choose **The Strange**, the recursion tab is enabled. Refer to [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions) for an explanation on how to use recursions.
 * **Additional Sentence Field:** This add another text field next to your focus. Use this for your domain in Gods of the Fall, your race in Shotguns & Sorcery, or the flavor of your type. You can rename this field.
 * **Additional Pool:** This adds a fourth pool to your stat pools. This one doesn’t have an Edge, though. Use this for Luck, Determination, or the Datasphere. You can rename this pool. If you are playing in Unmasked mode, there are separate settings for the teen and mask sheets.
+* **Show Tags Tab/Show Tags in Recursion Tab:** This either enables the tags tab (if the game mode is not The Strange) or enables tags in the recursion tab (if the game mode is The Strange). Refer to [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions) for an explanation on how to use tags.
 * **Hide Archive:** List items (skills, attacks, armor, abilities, equipment, etc.) can be archived. In that case, the item is moved to the end of the list and greyed out. With this setting, archived items are hidden instead.
 
 ### Skills Tab
