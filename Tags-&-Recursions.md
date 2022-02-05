@@ -2,7 +2,7 @@ Tags and recursions are used to quickly switch between different sets of items. 
 
 ## Tags
 
-Tags are mainly used to quickly archive and unarchive sets of items. In order to do that, add `#tag` to either the item’s name or its description, meaning that you simple have `#tag` written somewhere in the description. If you then use the #-button, it either archives or unarchives all items that are tagged.
+Tags are mainly used to quickly archive and unarchive sets of items. In order to do that, add `#tag` to either the item’s name or its description, meaning that you simple have `#tag` written somewhere in the description. If you then use the #-button on the tags tab, it either archives or unarchives all items that are tagged.
 
 > Example: Taggart has two tags defined in the tags list: Sword & Shield and Crossbow. He has tagged his sword attack and shield armor items with `#Sword & Shield` in their description. His crossbow attack and crossbow ammo are tagged with `#Crossbow` in their description. Right now, Taggart has his sword and shield equipped (meaning that those items aren’t archived), while his crossbow and ammo is archived. If he now uses the #-button of the Sword & Shield tag item, both his sword and shield are archived. With a click on the #-button of the crossbow tag item, his crossbow and ammo are unarchived and ready to use. This way, he can quickly switch between two sets of equipment.
 
