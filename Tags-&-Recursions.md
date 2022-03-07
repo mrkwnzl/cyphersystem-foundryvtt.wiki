@@ -18,6 +18,16 @@ Recursions basically work like exclusive tags, with the following differences: (
 
 > Example: Hopper has been on Earth and Ardeyn, so there are two recursions specified in the new tab. On Earth, Hopper *Entertains*, while on Ardeyn, Hopper *Slays Dragons*. Because of that, Hopper’s player has added `@Earth` to the description of the ability *Levity*, but `@Ardeyn` to the skills *Greatswords and lances* and *Names, habits, suspected lairs, and related topics regarding dragons in Ardeyn. You can make yourself understood in the language of dragons*, which Hopper is practiced and trained in, respectively, on Ardeyn. Hopper also added `@Ardeyn` to the ability *Dragon Bane*. When Hopper translates from Earth to Ardeyn, *Levity* is being archived, while the Ardeyn-specific skills and *Dragon Bane* are being unarchived.
 
+## Naming Conventions
+
+Tags and recursions only work when they follow these naming conventions:
+
+- They must be placed either in the description or the name of the item.
+- In the description, they must be placed either at the start of a new line, in a list (technically directly within any HTML tags), or with a space directly in front of it.
+- In the item name, they must either start the name or have a space in front of them.
+- Document links are reserved, so you can’t use “@macro,” ”@actor,” “@scene,” “@item,” “@rolltable,” “@journalentry,” “@cards,” "
+“@playlist,” “@playlistsound,” “@compendium,” or “@pdf” as recursion names. This list might be expanded in the future.
+
 ## Renaming Tags and Recursions
 
 When you rename a tag or recursion item, all instances of `#tag` and `@recursion` in the item’s names or their description are changed as well. You can also use the Rename @Tag/@Recursion macro to batch rename everything. Please note that renaming tags and recursions is case-sensitive. So if you have items tagged with `@earth`, that is a different tag than `@Earth`.
