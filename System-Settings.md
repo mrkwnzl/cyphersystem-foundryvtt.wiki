@@ -18,6 +18,10 @@ If you turn this setting on, all roll macros and roll buttons will calculate the
 
 This setting will enable roll buttons on PC character sheets. These roll buttons have the same functionality as item macros. The defaults for these rolls can be set for each item using the item settings on the item sheets.
 
+# Dice Tray
+
+This setting enables a dice tray on wither the left hand or right hand side of PC sheets. In the dice tray are buttons for simple d6, d10, d20, or d100 rolls.
+
 ## Use All-in-One Dialog as Default
 
 Normally, roll buttons and item macros (macros created by dragging items onto the macro bar) are quick rolls (macros that roll immediately) with some additional information in the chat output. For example, a skill roll will take the skill level into account and tell you that a roll is eased by 1 or two steps when the skill is trained or specialized, respectively. 
@@ -25,6 +29,10 @@ Normally, roll buttons and item macros (macros created by dragging items onto th
 You can open up the All-in-One dialog by holding alt while using a roll button or item macro. This setting reverts that behavior so that clicking the roll button or item macro brings up the All-in-One dialog while alt-clicking quick rolls.
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cs-fvtt-media/main/screenshots/all-in-one_dialog.png" width=500px>
+
+## Default Identification Status
+
+By default, when dragging & dropping artifacts and cyphers between actor sheets (or from the sidebar onto an actor sheet), the identification status is based on the setting set on the item sheet. With this setting, that can be overwritten so that cyphers and artifacts are identified or unidentified by default, regardless of the item setting. Whatever is chosen here, holding the alt key while dragging & dropping a cypher or artifact reverses the identification status. For example, if the setting is set so that the default is that cyphers and artifacts are unidentified when dragging & dropping them, holding alt while dragging & dropping marks them identified. If the setting is set to use the item setting, holding alt reverses the item setting.
 
 ## Show Welcome Message
 
