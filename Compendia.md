@@ -1,10 +1,10 @@
 The Cypher system comes with a number of compendia, where markers, macros, scenes, and settings can be found.
 
-## Cypher System Basic Skills
+## Basic Skills
 
 In this compendium, you can find pre-configured skills for [initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative) and defense rolls. They just come with a custom icon each and the appropriate pool pre-selected. The initiative skill is also setup as such.
 
-## Cypher System Markers
+## Markers
 
 In this compendium, some pre-made markers are prepared so that you can use them quickly in your game. This includes:
 
@@ -22,10 +22,10 @@ In this compendium, some pre-made markers are prepared so that you can use them 
 
 - **XP:** The XP marker is used as, well a marker for XP. See the screenshot in [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) for how that looks. (Note that in the screenshot, I’m using a different token image for the XP.)
 
-## Cypher System Scenes
+## Scenes
 
 This compendium contains the scene seen in the screenshot [Design Principles](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Design-Principles) in a light and a darker version.
 
-## Cypher System Macro Compendia
+## Macro Compendia
 
 The Cypher system also comes with three compendia for macros. See [Roll Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros), [Secret Setting Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Secret-Setting-Macros), and [Utility Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Utility-Macros) for details.
