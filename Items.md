@@ -50,14 +50,26 @@ Equipment is the item type for all kinds of items the PCs might hold. If some eq
 
 ## (Teen) Lasting Damage
 
-
+Lasting damage is damage that cannot easily recovered with recovery rolls. Refer to the Cypher System Rulebook, p. 436 for details. In the Cypher system, this is represented by the Lasting Damage items, which appear on the combat tab of PCs. Lasting damage is taken into account when reseting the Pool values.
 
 ## Oddities
 
+Oddities are items that are unique (and don’t have a quantity value for that reason).
+
 ## Power Shifts
+
+Power shifts appear on the skills tab of PCs. Not that they aren’t automatically added to dice rolls. Please modify skills and attacks according to your power shifts.
 
 ## Recursions
 
+Recursions are used for The Strange. Refer to [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions) for an explanation on how to use recursions.
+
 ## (Teen) Skills
 
+Skills are used for skills. If the roll buttons are enabled, skills are the primary way to make a roll and to modify that roll.
+
+Skills can be sorted into up to four categories, which can be defined in the PC’s sheet settings. Skills can also be used for [initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative).
+
 ## Tags
+
+Tags can be used to quickly archive or unarchive items of the PC. Refer to [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions) for an explanation on how to use tags.
