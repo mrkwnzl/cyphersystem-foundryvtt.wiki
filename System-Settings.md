@@ -37,3 +37,7 @@ By default, when dragging & dropping artifacts and cyphers between actor sheets 
 ## Show Welcome Message
 
 By default, a welcome message, which includes links to this wiki and Github, is sent to the chat each time you open your world. By disabling this option, no message is getting sent.
+
+## Overwrite Bar Brawl Settings
+
+This setting is only available when Bar Brawl is installed and active. With this setting, all resource bars of tokens are configured by the Cypher system, and the configuration cannot be changed by the user. With this setting disabled, the resource bars must be configured by the users. There are two Secret Setting macros, with which you can apply the Cypher system defaults to the selected tokens (or all tokens when none is selected), which should make configuring Bar Brawl yourself more easy.
