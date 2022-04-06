@@ -1,4 +1,6 @@
-The Cypher system comes with a number of compendia, where markers, macros, scenes, and settings can be found. The [Cypher System Compendium [↗︎]](https://foundryvtt.com/packages/cyphersystem-compendium) has a lot more compendia with all of the over 1200 abilities and all the cyphers, artifacts, and equipment from the Cypher System line of books, plus some pre-made scenes, and a collection of NPC meeples that you can use for a quick NPC on the canvas.
+The Cypher system comes with a number of compendia, where markers, macros, scenes, and settings can be found. 
+
+The [Cypher System Compendium [↗︎]](https://foundryvtt.com/packages/cyphersystem-compendium) has a lot more compendia with all of the over 1200 abilities and all the cyphers, artifacts, and equipment from the Cypher System line of books, plus some pre-made scenes, and a collection of NPC meeples that you can use for a quick NPC on the canvas.
 
 ## Basic Skills
 
