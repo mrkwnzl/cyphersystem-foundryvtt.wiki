@@ -6,7 +6,9 @@ These are modules specifically developed for the Cypher system.
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphersystem-compendium) | [GitHub-Page [↗︎]](https://github.com/mrkwnzl/cyphersystem-compendium)
 
-The Cypher System Compendium expands the Cypher system with compendia full of useful resources.
+The Cypher System Compendium expands the Cypher system with compendia containing all of the over 1200 abilities and all the cyphers, artifacts, and equipment from the Cypher System line of books, plus some pre-made scenes, and a collection of NPC meeples that you can use for a quick NPC on the canvas.
+
+The Fan Use License doesn’t permit the use of descriptive text, so the Cypher System Compendium comes with support for PDFoundy (see below). If [set up correctly [↗︎]](https://github.com/mrkwnzl/cyphersystem-compendium#setting-up-clickable-references-in-items), everything in the Cypher System Compendium comes with a clickable link that opens the PDF at the correct page.
 
 ### Cypher System Custom Sheets
 
@@ -41,6 +43,14 @@ Drag Ruler shows a ruler when you drag tokens around the map. This is pre-config
 | Distance  | Immediate  | Short  | Long   | Very long | Beyond |
 | :---:     | :---:      | :---:  | :---:  | :---:     | :---:  |
 | **Color** | blue       | green  | yellow | red       | black  |
+
+### PDFoundry
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/pdfoundry/) | [GitHub-Page [↗︎]](https://github.com/Djphoenix719/PDFoundry)
+
+With PDFoundry you can add PDFs as Journal entries. I use it for Cypher System rulebooks, so that I can share specific pages with the players and the players can browse the rules on their own.
+
+Players cannot download the PDFs, only view.
 
 ### Rounded Distance for Measured Templates
 
@@ -79,11 +89,3 @@ This module adds all (or almost all) icons from game-icons.net to the user data 
 With Journal Templates you can create your own templates for all editors in Foundry VTT. You can use this to add templates for PCs’ notes or NPC descriptions.
 
 Let me know if you have made a useful template you want to share. We’ll add it to a list here.
-
-### PDFoundry
-
-[Foundry-Page [↗︎]](https://foundryvtt.com/packages/pdfoundry/) | [GitHub-Page [↗︎]](https://github.com/Djphoenix719/PDFoundry)
-
-With PDFoundry you can add PDFs as Journal entries. I use it for Cypher System rulebooks, so that I can share specific pages with the players and the players can browse the rules on their own.
-
-Players cannot download the PDFs, only view.
