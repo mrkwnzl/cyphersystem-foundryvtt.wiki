@@ -27,3 +27,7 @@ Refer to other sections of the Wiki for additional explanations on how to use th
 ## Adding Other Modules
 
 There’s a massive amount of useful modules available for Foundry VTT. I compiled a list with the ones that play nicely with the Cypher System in the [Recommended & Useful Modules](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Recommended-&-Useful-Modules) section.
+
+## Introduction Video on YouTube
+
+Qedhup has made [a series of introduction videos [↗︎]](https://www.youtube.com/watch?v=sY2wVK2ym5o&list=PLUFYyYxaAWEo5i916UxoCEKWThyqPXIE4) for the Cypher System using Foundry VTT. It’s a great way to learn get started!
