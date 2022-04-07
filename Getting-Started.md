@@ -30,4 +30,4 @@ There’s a massive amount of useful modules available for Foundry VTT. I compil
 
 ## Introduction Video on YouTube
 
-Qedhup has made [a series of introduction videos [↗︎]](https://www.youtube.com/watch?v=sY2wVK2ym5o&list=PLUFYyYxaAWEo5i916UxoCEKWThyqPXIE4) for the Cypher System using Foundry VTT. It’s a great way to learn get started!
+Qedhup has made [a series of introduction videos [↗︎]](https://www.youtube.com/watch?v=sY2wVK2ym5o&list=PLUFYyYxaAWEo5i916UxoCEKWThyqPXIE4) for the Cypher System using Foundry VTT. It’s a great way to learn how to get started!
