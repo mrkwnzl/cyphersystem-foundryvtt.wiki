@@ -12,6 +12,7 @@
 * [Roll Buttons](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Buttons)
 * [Initiative](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Initiative)
 * [Tags & Recursions](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Tags-&-Recursions)
+* [Actor Data Structure](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Data-Structure)
 
 ## [Items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Items)
 * [Moving Items Between Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Moving-Items-Between-Actors)
