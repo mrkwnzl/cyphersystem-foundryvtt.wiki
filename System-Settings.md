@@ -18,7 +18,7 @@ If you turn this setting on, all roll macros and roll buttons will calculate the
 
 This setting will enable roll buttons on PC character sheets. These roll buttons have the same functionality as item macros. The defaults for these rolls can be set for each item using the item settings on the item sheets.
 
-# Dice Tray
+## Dice Tray
 
 This setting enables a dice tray on wither the left hand or right hand side of PC sheets. In the dice tray are buttons for simple d6, d10, d20, or d100 rolls.
 
