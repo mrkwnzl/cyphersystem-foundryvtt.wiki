@@ -7,7 +7,7 @@
 | Type | system.basic.type | String |
 | Focus | system.basic.focus | String |
 | Additional Sentence Field | system.basic.additionalSentence | String |
-| Unmasked Form | system.basic.unmaskedForm | "Maks", "Teen" |
+| Unmasked Form | system.basic.unmaskedForm | "Mask", "Teen" |
 | Tier | system.basic.tier | Integer |
 | Effort | system.basic.effort | Integer |
 | XP | system.basic.xp | Integer |
