@@ -1,3 +1,0 @@
-The Marker sheet is a catch-all sheet for everything else. I use it for tokens on the virtual game table. I don’t use maps, but a virtual desktop (see screenshots), where we move around tokens like we do on an actual physical table. We use it for XP tokens, Cyphers, counting ammo and time, and temporary equipment.
-
-It comes with a field for a level and a quantity, you that you can use it to count stuff.
