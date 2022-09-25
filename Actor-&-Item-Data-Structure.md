@@ -1,6 +1,6 @@
 # PC Actors
 
-| Value | Data Path v2 | Valid Values |
+| Value | Data Path | Valid Values |
 | ----- | ------------ | ------------ |
 | **Basic Info** |   |   |
 | Descriptor | system.basic.descriptor | String |
