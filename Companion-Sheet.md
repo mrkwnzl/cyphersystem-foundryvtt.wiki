@@ -1,1 +1,0 @@
-The Companion sheet is intended for use with Predation, but might be helpful in other games. Pretty self-explanatory. Let me know if you have questions.
