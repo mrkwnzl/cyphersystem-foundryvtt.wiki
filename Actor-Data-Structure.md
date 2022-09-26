@@ -92,12 +92,12 @@
 | Name Category 4 | system.settings.equipment.currency.nameCategory4 | String |
 | Name Category 5 | system.settings.equipment.currency.nameCategory5 | String |
 | Name Category 6 | system.settings.equipment.currency.nameCategory6 | String |
-| Quantity 1 | system.settings.equipemt.currency.quantity1 | Integer |
-| Quantity 2 | system.settings.equipemt.currency.quantity2 | Integer |
-| Quantity 3 | system.settings.equipemt.currency.quantity3 | Integer |
-| Quantity 4 | system.settings.equipemt.currency.quantity4 | Integer |
-| Quantity 5 | system.settings.equipemt.currency.quantity5 | Integer |
-| Quantity 6 | system.settings.equipemt.currency.quantity6 | Integer |
+| Quantity 1 | system.settings.equipment.currency.quantity1 | Integer |
+| Quantity 2 | system.settings.equipment.currency.quantity2 | Integer |
+| Quantity 3 | system.settings.equipment.currency.quantity3 | Integer |
+| Quantity 4 | system.settings.equipment.currency.quantity4 | Integer |
+| Quantity 5 | system.settings.equipment.currency.quantity5 | Integer |
+| Quantity 6 | system.settings.equipment.currency.quantity6 | Integer |
 | Cyphers Active | system.settings.equipment.cyphers.active | Boolean |
 | Cyphers Name | system.settings.equipment.cyphers.name | String |
 | Artifacts Active | system.settings.equipment.artifacts.active | Boolean |
