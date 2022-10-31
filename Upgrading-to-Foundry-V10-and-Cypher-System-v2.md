@@ -42,8 +42,8 @@ Depending on how many actors and items you have in your world, migration can tak
 
 ### There’s an error in the console during migration
 
-See if the error message makes any sense to you, and act accordingly. If the error doesn’t make sense to you, try disabling all modules and reload your world (F5 on Windows, option-cmd-R on macOS). The migration should start again. If it doesn’t, use the Macro “[World] Migrate Data” to start that process manually. If the error is gone, and you get the message that the migration is complete, check your data (see the section above). If the error persists, make a screenshot of the error (expand the message!), and then contact me on Discord or here on GitHub. You’ll likely need your backup, then!
+See if the error message makes any sense to you, and act accordingly. If the error doesn’t make sense to you, try disabling all modules and reload your world (F5 on Windows, cmd-R on macOS). The migration should start again. If it doesn’t, use the Macro “[World] Migrate Data” to start that process manually. If the error is gone, and you get the message that the migration is complete, check your data (see the section above). If the error persists, make a screenshot of the error (expand the message!), and then contact me on Discord or here on GitHub. You’ll likely need your backup, then!
 
 ### There wasn’t an error in the console, but something is not working
 
-Check the console for errors (F12 on Windows, option-cmd-I on macOS). Try disabling all modules and reload your world (F5 on Windows, option-cmd-R on macOS). If the error persists, make a screenshot of the error (expand the message!), and then contact me on Discord or here on GitHub.
+Check the console for errors (F12 on Windows, option-cmd-I on macOS). Try disabling all modules and reload your world (F5 on Windows, cmd-R on macOS). If the error persists, make a screenshot of the error (expand the message!), and then contact me on Discord or here on GitHub.
