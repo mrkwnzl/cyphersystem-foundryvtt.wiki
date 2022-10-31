@@ -26,7 +26,7 @@ Both Foundry V10 and the Cypher system v2 have massive internal changes, which n
 
 1. **Check your data:** Check the actors and items of your world. Is everything there and where it should be? If yes, I did my job right and everything worked. If not, please refer to the Troubleshooting section below.
 
-2. **Update your custom macros:** Since the data structure of Foundry and the Cypher system has changed dramatically, it’s needed that you update your macros. You can find the new data paths here: [Actor Data Structure](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Data-Structure)
+2. **Update your custom macros:** Since the data structure of Foundry and the Cypher system has changed dramatically, it’s needed that you update your macros. You can find the new data paths here: [Actor Data Structure](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Data-Structure) (this is a work in progress, the other actor and items come shortly)
 
     If you need help, feel free to contact me on Discord or here on GitHub.
 
