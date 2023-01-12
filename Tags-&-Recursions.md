@@ -26,7 +26,7 @@ Tags and recursions only work when they follow these naming conventions:
 - In the description, they must be placed either at the start of a new line, in a list (technically directly within any HTML tags), or with a space directly in front of it.
 - In the item name, they must either start the name or have a space in front of them.
 - They should be unique and not be a substring of a different tag or recursion. For example, `#Sword` is a subset of `#Sword & Shield` and should be avoided for that reason. Using `#Sword` would then also affect `#Sword & Shield`. If `#Sword` were to be deleted or renamed, it would delete or rename the corresponding part of `#Sword & Shield` as well. As a workaround, if necessary, you can wrap the tag or recursion in parentheses or brackets (`#[Sword]` and `#[Sword & Shield]` are unique tags).
-- Document links are reserved, so you can’t use `@macro`, `@actor`, `@scene`, @item`, `@rolltable`, `@journalentry`, `@cards`, `@playlist`, `@playlistsound`, `@compendium`, or `@pdf` as recursion names. This list might be expanded in the future.
+- Document links are reserved, so you can’t use `@macro`, `@actor`, `@scene`, `@item`, `@rolltable`, `@journalentry`, `@cards`, `@playlist`, `@playlistsound`, `@compendium`, or `@pdf` as recursion names. This list might be expanded in the future.
 
 ## Renaming Tags and Recursions
 
