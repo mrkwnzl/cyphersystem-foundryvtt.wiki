@@ -30,4 +30,4 @@ Tags and recursions only work when they follow these naming conventions:
 
 ## Renaming Tags and Recursions
 
-When you rename a tag or recursion item, all instances of `#tag` and `@recursion` in the item’s names or their description are changed as well. You can also use the Rename @Tag/@Recursion macro to batch rename everything. Please note that renaming tags and recursions is case-sensitive. So if you have items tagged with `@earth`, that is a different tag than `@Earth`.
+When you rename a tag or recursion item, all instances of `#tag` and `@recursion` in the item’s names or their description are changed as well. You can also use the Rename #Tag/@Recursion macro to batch rename everything. Please note that renaming tags and recursions is case-sensitive. So if you have items tagged with `@earth`, that is a different tag than `@Earth`.
