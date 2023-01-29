@@ -4,10 +4,12 @@ When you encounter a bug, I’m going to need to reproduce the bug in order to b
 2. How are you hosting?
 3. What version of Foundry are you using?
 4. What version of the Cypher system are you using?
-5. What isn’t working? What are you trying to accomplish? What are you expecting to happen? What is actually happening?
+5. What isn’t working? What are you trying to accomplish? What are you expecting to happen? What is actually happening? Please be as specific as possible.
 6. What are the exact steps you or your player can take to reproduce the behavior, starting from logging into Foundry? This means every mouse click.
 7. What have you tried to fix the behavior? Common strategies are reloading Foundry, restarting the server, restarting the browser, and clearing the cache (ctrl-F5).
 8. Is there an error in the console (F12)?
-9. If applicable, can you provide a screenshot? 
+9. If applicable, can you provide a screenshot?
 
-Thanks
+You can report bugs [here on GitHub](https://github.com/mrkwnzl/cyphersystem-foundryvtt/issues/new?assignees=mrkwnzl&labels=bug&template=bug_report.md) or in the bug report channel on [Discord](https://discord.gg/C5zGgtyhwa).
+
+Thanks!
