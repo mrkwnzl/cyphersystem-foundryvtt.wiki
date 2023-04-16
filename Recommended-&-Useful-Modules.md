@@ -1,6 +1,6 @@
 ## Recommended Modules
 
-I recommend to use these modules with the Cypher System. While not strictly necessary, they deliver Cypher-specific functionality.
+I recommend to use these modules for every game.
 
 ### Cypher System Compendium
 
@@ -40,7 +40,13 @@ This module lets you define certain steps for the Measurement Templates. This ca
 
 ## Add-on Modules for the System
 
-These are modules specifically developed for the Cypher system.
+These are modules specifically developed for the Cypher system. Install these modules only if you really need the functionality. I recommend playing without them a few times and see if you are missing something these modules add. The modules marked as “Basic” can be used right out of the box and need little to none configuration. The modules marked as “Advanced” change some of the way the system is being used in a fundamental way and they might need further custom configuration.
+
+### Cypher System Combat Tracker
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphercombat) | [GitHub-Page [↗︎]](https://github.com/gonzaPaEst/cyphercombat)
+
+This modifiers the combat tracker with Cypher-specific functionality, such as added stats to each combatant.
 
 ### Cypher System Custom Sheets
 
@@ -53,6 +59,12 @@ This adds custom PC sheets with atmospheric sheet backgrounds to the Cypher Syst
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/nice-cypher-add-ons) | [GitHub-Page [↗︎]](https://github.com/NiceTSY/nice-cypher-add-ons)
 
 This adds small quality of life add-ons, such as automatically defining cyphers and artifacts as unidentified, a GM Intrusion button to tokens, or a trade button for equipment.
+
+### Cypher System Character Creation Pack/Compendium
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/cypher-addons-compendiums) | [GitHub-Page [↗︎]](https://github.com/farling42/fvtt-cypher-addons-compendiums)
+
+Building upon functionality of Nice(TSY) Cypher System Add-ons, this adds automation for character creation based on journal entries with information about the chosen Descriptor, Type and Focus. **This is an advanced module**, with multiple other modules as requirement and customization of your character requires deeper understanding of how this module works. I recommend using this module only if you have a specific need to automate character creation. Using the CSRD Compendium and dragging & dropping abilities and equipment (see the video above) might be easier and more flexible.
 
 ## Other Useful Modules
 
@@ -75,11 +87,3 @@ This module allows you to export your characters to the official character sheet
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/game-icons-net/) | [GitHub-Page [↗︎]](https://github.com/datdamnzotz/icons/blob/master/README-FoundryVTT.md)
 
 This module adds all (or almost all) icons from game-icons.net to the user data in the file picker. Almost all icons in Foundry and the Cypher System game system are from there. You can use these icons and it will blend right in!
-
-### Journal Templates
-
-[Foundry-Page [↗︎]](https://foundryvtt.com/packages/journal-templates/) | [GitHub-Page [↗︎]](https://github.com/pumbers/journal-templates)
-
-With Journal Templates you can create your own templates for all editors in Foundry VTT. You can use this to add templates for PCs’ notes or NPC descriptions.
-
-Let me know if you have made a useful template you want to share. We’ll add it to a list here.
