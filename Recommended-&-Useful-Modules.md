@@ -30,14 +30,6 @@ Drag Ruler shows a ruler when you drag tokens around the map. This is pre-config
 | :---:     | :---:      | :---:  | :---:  | :---:     | :---:  |
 | **Color** | blue       | green  | yellow | red       | black  |
 
-### Rounded Distance for Measured Templates
-
-[Foundry-Page [↗︎]](https://foundryvtt.com/packages/rounded-distance-for-measured-templates) | [GitHub-Page [↗︎]](https://github.com/cdverrett94/rounded-distance-for-measured-templates)
-
-This module lets you define certain steps for the Measurement Templates. This can be used to define immediate, short, and long distances. Use these settings (or corresponding ones when using feet instead of meters):
-
-<img src="https://raw.githubusercontent.com/mrkwnzl/cs-fvtt-media/main/screenshots/rounded_distances.png" width=500px>
-
 ## Add-on Modules for the System
 
 These are modules specifically developed for the Cypher system. Install these modules only if you really need the functionality. **I recommend playing without them a few times and see if you are missing something these modules add.**
@@ -87,3 +79,11 @@ This module allows you to export your characters to the official character sheet
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/game-icons-net/) | [GitHub-Page [↗︎]](https://github.com/datdamnzotz/icons/blob/master/README-FoundryVTT.md)
 
 This module adds all (or almost all) icons from game-icons.net to the user data in the file picker. Almost all icons in Foundry and the Cypher System game system are from there. You can use these icons and it will blend right in!
+
+### Rounded Distance for Measured Templates
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/rounded-distance-for-measured-templates) | [GitHub-Page [↗︎]](https://github.com/cdverrett94/rounded-distance-for-measured-templates)
+
+This module lets you define certain steps for the Measurement Templates. This can be used to define immediate, short, and long distances. Use these settings (or corresponding ones when using feet instead of meters):
+
+<img src="https://raw.githubusercontent.com/mrkwnzl/cs-fvtt-media/main/screenshots/rounded_distances.png" width=500px>
