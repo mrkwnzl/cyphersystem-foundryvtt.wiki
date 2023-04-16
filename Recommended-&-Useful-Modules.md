@@ -1,30 +1,16 @@
-## Add-on Modules for the System
+## Recommended Modules
 
-These are modules specifically developed for the Cypher system.
+I recommend to use these modules with the Cypher System. While not strictly necessary, they deliver Cypher-specific functionality.
 
 ### Cypher System Compendium
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphersystem-compendium) | [GitHub-Page [↗︎]](https://github.com/mrkwnzl/cyphersystem-compendium)
 
-The Cypher System Compendium expands the Cypher system with compendia containing all of the over 1200 abilities and all the cyphers, artifacts, and equipment from the Cypher System line of books, plus some pre-made scenes, and a collection of NPC meeples that you can use for a quick NPC on the canvas.
+The Cypher System Compendium expands the Cypher system with compendia containing all of the over 1200 abilities and all the cyphers, artifacts, and equipment from the Cypher System line of books.
 
-The Fan Use License doesn’t permit the use of descriptive text, so the Cypher System Compendium comes with support for PDFoundy (see below). If [set up correctly [↗︎]](https://github.com/mrkwnzl/cyphersystem-compendium#setting-up-clickable-references-in-items), everything in the Cypher System Compendium comes with a clickable link that opens the PDF at the correct page.
+See this short demo on how to create a character using the CSRD Compendium:
 
-### Cypher System Custom Sheets
-
-[Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphersheets) | [GitHub-Page [↗︎]](https://github.com/gonzaPaEst/cyphersheets)
-
-This adds custom PC sheets with atmospheric sheet backgrounds to the Cypher System.
-
-### Nice(TSY) Cypher System Add-ons
-
-[Foundry-Page [↗︎]](https://foundryvtt.com/packages/nice-cypher-add-ons) | [GitHub-Page [↗︎]](https://github.com/NiceTSY/nice-cypher-add-ons)
-
-This adds small quality of life add-ons, such as automatically defining cyphers and artifacts as unidentified, a GM Intrusion button to tokens, or a trade button for equipment.
-
-## Recommended Modules
-
-I recommend to use these modules with the Cypher System. While not strictly necessary, they deliver Cypher-specific functionality.
+[![Cypher Character Creation Demo](https://img.youtube.com/vi/VZMIhmg9MNM/0.jpg)](https://www.youtube.com/watch?v=VZMIhmg9MNM)
 
 ### Bar Brawl
 
@@ -44,14 +30,6 @@ Drag Ruler shows a ruler when you drag tokens around the map. This is pre-config
 | :---:     | :---:      | :---:  | :---:  | :---:     | :---:  |
 | **Color** | blue       | green  | yellow | red       | black  |
 
-### PDFoundry
-
-[Foundry-Page [↗︎]](https://foundryvtt.com/packages/pdfoundry/) | [GitHub-Page [↗︎]](https://github.com/Djphoenix719/PDFoundry)
-
-With PDFoundry you can add PDFs as Journal entries. I use it for Cypher System rulebooks, so that I can share specific pages with the players and the players can browse the rules on their own.
-
-Players cannot download the PDFs, only view.
-
 ### Rounded Distance for Measured Templates
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/rounded-distance-for-measured-templates) | [GitHub-Page [↗︎]](https://github.com/cdverrett94/rounded-distance-for-measured-templates)
@@ -60,7 +38,23 @@ This module lets you define certain steps for the Measurement Templates. This ca
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cs-fvtt-media/main/screenshots/rounded_distances.png" width=500px>
 
-## Useful Modules
+## Add-on Modules for the System
+
+These are modules specifically developed for the Cypher system.
+
+### Cypher System Custom Sheets
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/cyphersheets) | [GitHub-Page [↗︎]](https://github.com/gonzaPaEst/cyphersheets)
+
+This adds custom PC sheets with atmospheric sheet backgrounds to the Cypher System.
+
+### Nice(TSY) Cypher System Add-ons
+
+[Foundry-Page [↗︎]](https://foundryvtt.com/packages/nice-cypher-add-ons) | [GitHub-Page [↗︎]](https://github.com/NiceTSY/nice-cypher-add-ons)
+
+This adds small quality of life add-ons, such as automatically defining cyphers and artifacts as unidentified, a GM Intrusion button to tokens, or a trade button for equipment.
+
+## Other Useful Modules
 
 These modules are nice to have. In my opinion, they improve the gaming experience with Foundry VTT playing Cypher, but they are by no means necessary.
 
