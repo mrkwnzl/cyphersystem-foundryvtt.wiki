@@ -40,7 +40,7 @@ This module lets you define certain steps for the Measurement Templates. This ca
 
 ## Add-on Modules for the System
 
-These are modules specifically developed for the Cypher system. Install these modules only if you really need the functionality. I recommend playing without them a few times and see if you are missing something these modules add. The modules marked as “Basic” can be used right out of the box and need little to none configuration. The modules marked as “Advanced” change some of the way the system is being used in a fundamental way and they might need further custom configuration.
+These are modules specifically developed for the Cypher system. Install these modules only if you really need the functionality. **I recommend playing without them a few times and see if you are missing something these modules add.**
 
 ### Cypher System Combat Tracker
 
