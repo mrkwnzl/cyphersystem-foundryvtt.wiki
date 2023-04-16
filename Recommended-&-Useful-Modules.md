@@ -10,10 +10,6 @@ The Cypher System Compendium expands the Cypher system with compendia containing
 
 See this short demo on how to create a character using the CSRD Compendium:
 
-[![Cypher Character Creation Demo](https://img.youtube.com/vi/VZMIhmg9MNM/0.jpg)](https://www.youtube.com/watch?v=VZMIhmg9MNM)
-
-https://www.youtube.com/watch?v=VZMIhmg9MNM
-
 https://user-images.githubusercontent.com/40534855/232312288-b3afec1e-f92a-43b2-9746-020c4ad3ae2f.mp4
 
 ### Bar Brawl
