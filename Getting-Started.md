@@ -1,6 +1,12 @@
-## Installing the System
+## Installing the System & Recommended Modules
 
 You can install the system in the Foundry Game System menu and create a world for that system, as described in the [Foundry VTT Knowledge Base [↗︎]](https://foundryvtt.com/article/tutorial/).
+
+Install and enable these recommended modules:
+
+* [CSRD Compendium](https://foundryvtt.com/packages/cyphersystem-compendium)
+* [Bar Brawl](https://foundryvtt.com/packages/barbrawl/)
+* [Drag Ruler](https://foundryvtt.com/packages/drag-ruler/)
 
 ## Preparing the Tabletop Scene
 
@@ -10,7 +16,7 @@ When you first open your world, it is blank. You can create characters and items
 
 You can customize the system in the [system settings](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/System-Settings), especially if you want some more automation in form of roll buttons in your games, or if you play with the popular house rule of not decreasing the difficulty *before* you roll, but instead add or subtract easements and hindrances, respectively, to the difficulty you have beaten *after* the roll (which I call “effective difficulty”).
 
-## Preparing Dice Macros
+## Preparing Macros
 
 The system comes with various macros to make your game a little easier. Refer to the [macro section](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros) for more info about the macros and how to set them up.
 
