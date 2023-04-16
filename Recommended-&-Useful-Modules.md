@@ -12,6 +12,8 @@ See this short demo on how to create a character using the CSRD Compendium:
 
 [![Cypher Character Creation Demo](https://img.youtube.com/vi/VZMIhmg9MNM/0.jpg)](https://www.youtube.com/watch?v=VZMIhmg9MNM)
 
+https://www.youtube.com/watch?v=VZMIhmg9MNM
+
 ### Bar Brawl
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/barbrawl/) | [GitLab-Page [↗︎]](https://gitlab.com/woodentavern/foundryvtt-bar-brawl)
