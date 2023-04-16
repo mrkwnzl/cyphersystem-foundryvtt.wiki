@@ -14,6 +14,8 @@ See this short demo on how to create a character using the CSRD Compendium:
 
 https://www.youtube.com/watch?v=VZMIhmg9MNM
 
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VZMIhmg9MNM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 ### Bar Brawl
 
 [Foundry-Page [↗︎]](https://foundryvtt.com/packages/barbrawl/) | [GitLab-Page [↗︎]](https://gitlab.com/woodentavern/foundryvtt-bar-brawl)
