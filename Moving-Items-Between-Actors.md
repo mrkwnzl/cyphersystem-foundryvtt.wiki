@@ -4,7 +4,7 @@ You can drag & drop all items between actors and from the item sidebar onto an a
 
 * **Equipment, Crafting Material, and Ammo:** You’ll get asked how many of them you want to move to the other actor. The amount is then subtracted from the original actor. Note that you can’t move more items than the original actors has. The item never gets archived or deleted this way, even when the quantity of the original hits 0. 
 
-    The GM can hold alt while dragging & dropping an item between to characters to simply duplicate the item. The original will stay on the original actor unchanged and a new item with the same quantity as the original item is created on the receiving PC. A new item is created even if the character already has an item with that name.
+    The GM can hold alt while dragging & dropping an item between two characters to simply duplicate the item. The original will stay on the original actor unchanged and a new item with the same quantity as the original item is created on the receiving PC. A new item is created even if the character already has an item with that name.
 
    When dragging & dropping items from the sidebar instead of another character, the maximum value is there for the default amount of the item, but the limit can be exceeded.
 
