@@ -2,9 +2,11 @@ You can drag & drop all items between actors and from the item sidebar onto an a
 
 * **(Teen) Skills, Power Shifts, Lasting Damage, (Teen) Attacks, (Teen) Armor, Abilities, Cyphers, Artifacts, and Oddities:** You’ll get asked what you want to do with the original item. You can archive or delete it. If the receiving actor already has an item with that name, it will get duplicated. Holding alt while dragging & dropping will keep the original item on the original actor unchanged.
 
-* **Equipment, Crafting Material, and Ammo:** You’ll get asked how many of them you want to move to the other actor. The amount is then subtracted from the original actor. Note that you can’t move more items than the original actors has. The item never gets archived or deleted this way, even when the quantity of the original hits 0. Holding alt while dragging & dropping will add the full amount of items on the receiving character and keep the original item on the original actor unchanged.
+* **Equipment, Crafting Material, and Ammo:** You’ll get asked how many of them you want to move to the other actor. The amount is then subtracted from the original actor. Note that you can’t move more items than the original actors has. The item never gets archived or deleted this way, even when the quantity of the original hits 0. 
 
-    If these items have an empty quantity value, meaning that the quantity field on the sheet is empty and does not contain a number (not even “0”), you can simply specify how many of the item gets added to the receiving character. This is especially useful when you want to have items in the sidebar that can be added to characters unrestricted.
+    The GM can hold alt while dragging & dropping an item between to characters to simply duplicate the item. The original will stay on the original actor unchanged and a new item with the same quantity as the original item is created on the receiving PC. A new item is created even if the character already has an item with that name.
+
+   When dragging & dropping items from the sidebar instead of another character, the maximum value is there for the default amount of the item, but the limit can be exceeded.
 
 ## Trading Between Players
 
