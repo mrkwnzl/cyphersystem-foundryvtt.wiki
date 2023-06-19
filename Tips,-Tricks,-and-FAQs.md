@@ -20,9 +20,7 @@ When you alt-click the name of an item, the description will be sent to the chat
 
 ## Sorting & Categorizing Skills, Abilities, and Equipment
 
-Skills and abilities can be sorted into four categories, the names of which you can determine in the settings tab of the PC actor. In order to then sort the skills or abilities, go to the setting tab of the item and select what heading they should be sorted under.
-
-Equipment cannot be sorted in the same way, simply because there are already different categories of equipment (equipment, cyphers, artifacts, and so on). If you want to sort those further, I recommend either archiving some equipment (e.g., when they aren’t actively equipped or stored in the backpack) or prepending the item name with a tag in brackets, such as [Backpack] for all items that are in the backpack.
+Skills, abilities, and equipment can be sorted into four categories, the names of which you can determine in the settings tab of the PC actor. See [Item Categories](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Categories) for details.
 
 ## Templates for Actors & Items
 
