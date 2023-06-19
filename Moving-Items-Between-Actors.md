@@ -1,12 +1,20 @@
-You can drag & drop all items between actors and from the item sidebar onto an actor to duplicate that item on the receiving character. How exactly this works depends on the type of item:
+## Dragging & Dropping Items
 
-* **(Teen) Skills, Power Shifts, Lasting Damage, (Teen) Attacks, (Teen) Armor, Abilities, Cyphers, Artifacts, and Oddities:** You’ll get asked what you want to do with the original item. You can archive or delete it. If the receiving actor already has an item with that name, it will get duplicated. Holding alt while dragging & dropping will keep the original item on the original actor unchanged.
+Internally, items are divided into three types: 
 
-* **Equipment, Crafting Material, and Ammo:** You’ll get asked how many of them you want to move to the other actor. The amount is then subtracted from the original actor. Note that you can’t move more items than the original actors has. The item never gets archived or deleted this way, even when the quantity of the original hits 0. 
+1. Character Properties: ["ability", "lasting-damage", "power-shift", "skill", "recursion", "tag"]
+2. Unique Items: ["armor", "artifact", "attack", "cypher", "oddity"]
+3. Quantifiable Items: ["ammo", "equipment", "material"]
 
-    The GM can hold alt while dragging & dropping an item between two characters to simply duplicate the item. The original will stay on the original actor unchanged and a new item with the same quantity as the original item is created on the receiving PC. A new item is created even if the character already has an item with that name.
+Depending on the type, dragging & dropping items between actors and the sidebar does different things: 
 
-   When dragging & dropping items from the sidebar instead of another character, the maximum value is there for the default amount of the item, but the limit can be exceeded.
+**Character properties** aren’t things that can be shared between characters in-game. That’s why only GMs can drag character properties between actors. They will simply be duplicated at the target. Players can’t drag character properties between actors. 
+
+**Unique items** can only exist once in-game, so when dragging & dropping them between actors, you are being asked what you want to do with the original item. You can archive or delete it. GMs can duplicate them by dragging them into the sidebar first and so create a new unique item in the world when dragging it to the actor sheet. 
+
+**Quantifiable items** exist in a certain number in the world. When dragging them between actors, you are being asked how many you want to move to the target actor. The quantity is then subtracted from the origin actor. When dragging them from the sidebar onto the actor sheet, the quantity is not limited (although the max indicates the usual quantity for that item). GMs can duplicate them by dragging them into the sidebar first and so create new quantifiable items in the world when dragging them to the actor sheet. 
+
+Skills, abilities, and equipment can further be dragged & dropped between categories, if they are set. If they are being dragged from the sidebar, they can also directly being dragged into the category, with the exception that if you are dragging an already existing quantifiable item onto a character, the quantity of the existing item is increased and it stays in the category it’s currently in.
 
 ## Trading Between Players
 
