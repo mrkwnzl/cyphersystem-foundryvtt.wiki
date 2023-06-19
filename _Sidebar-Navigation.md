@@ -17,6 +17,7 @@
 
 ## [Items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Items)
 * [Moving Items Between Actors](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Moving-Items-Between-Actors)
+* [Item Categories](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Item-Categories)
 
 ## [Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Macros)
 * [Roll Macros](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Roll-Macros)
