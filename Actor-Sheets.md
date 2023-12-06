@@ -1,5 +1,7 @@
 The actor sheets consist of the basic information in the sheet header and tabs for Skills, Combat, Abilities, Equipment, Notes, and Settings. All list items can be clicked to reveal the description of the item. This page references the PC sheet, but its principles apply to all actor sheets.
 
+For an overview in video form, check out Qedhup’s video: https://www.youtube.com/watch?v=B0g_4jsASl4
+
 Below, you find info about the [Unmasked and The Strange game modes](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets#general-settings) and [creating macros from list items](https://github.com/mrkwnzl/cyphersystem-foundryvtt/wiki/Actor-Sheets#tabs-item-macros-descriptions-and-the-archive).
 
 <img src="https://raw.githubusercontent.com/mrkwnzl/cs-fvtt-media/main/screenshots/pc_sheet.png" width=500px>
